@@ -1,0 +1,6 @@
+caches against the records (2026-11-29 00:29): run folder /scratch/PROJECT/USER/rewire_work/earlier_campaign/clinic_final; caches /scratch/PROJECT/USER/rewire_work/cache
+  [STOP]   stream A: cache identifier 937a0643d016159f, the run folder was computed on aa5078eadef1675a
+             (the counts of the records are not in /scratch/PROJECT/USER/rewire_work/cache/from_records: unpack the records zip with 'restore' to see what differs)
+  [ok]     stream C: cache identifier 82260ff5e6436552 equals the one of the run folder
+  [STOP]   stream A: 0 of 5 seeds agree with the records; seed 0: settings of the stream differ from the record: enc_T 100 here, 200 in the record
+==== 2 lines stop the run, 0 to look at

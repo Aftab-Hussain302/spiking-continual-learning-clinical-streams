@@ -1,0 +1,11 @@
+# The campaign ran with python 3.12.13, torch 2.12.1 (CUDA 13.0 build) and numpy 2.5.0; scripts/cluster/setup_env.sh installs
+# exactly these two and the newest compatible versions of the rest, and writes what it installed to <environment>/pip_freeze.txt.
+torch==2.12.1
+numpy==2.5.0
+scipy
+pandas
+pyarrow
+pyedflib
+matplotlib
+pytest
+kaggle

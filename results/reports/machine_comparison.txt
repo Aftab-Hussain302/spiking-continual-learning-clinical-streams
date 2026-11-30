@@ -1,0 +1,67 @@
+two campaigns, unit by unit (2026-11-29 01:16)
+earlier: /scratch/PROJECT/USER/rewire_work/earlier_campaign/clinic_final  (432 units with learner records)
+this:    /scratch/PROJECT/USER/rewire_work/runs/clinic_final  (488 units with learner records)
+libraries: {'python': '3.12.13', 'torch': '2.12.1+cu130', 'numpy': '2.5.0'}  ->  {'python': '3.12.13', 'torch': '2.12.1+cu130', 'numpy': '2.5.0'}
+units in both: 432; learner records compared: 706
+  [ok]     stream A: 593 records, 593 of them computed on identical streams (same schedule)
+  [CHECK]  stream A: settings that differ between the two campaigns: T, enc_T
+  [CHECK]  stream A: balanced accuracy differs by at most 6.60 points, 1.455 on average; the same to 0.005 points in 1 of 593 records (tolerance 0.5 points)
+  [CHECK]  stream A: lifetime energy of the records whose write decisions did not change: largest relative difference 3.3e-01 (a count of operations: it does not depend on the card)
+  [CHECK]  stream A: learners whose gate decided differently at some chunk in 20 records: rewire_gated, rewire_gated_maha, rewire_vote_gated
+  [ok]     stream C: 113 records, 113 of them computed on identical streams (same schedule)
+  [CHECK]  stream C: balanced accuracy differs by at most 4.38 points, 0.308 on average; the same to 0.005 points in 61 of 113 records (tolerance 0.5 points)
+  [CHECK]  stream C: lifetime energy of the records whose write decisions did not change: largest relative difference 1.5e-05 (a count of operations: it does not depend on the card)
+
+means over the seeds of the main grid, the numbers an article reports: balanced accuracy (%), earlier -> this
+  A  joint                       42.24 ->  41.93 (-0.31)   5 seeds
+  A  rewire_vote_gated           41.87 ->  41.78 (-0.09)   5 seeds
+  A  rewire_vote                 41.59 ->  41.86 (+0.27)   5 seeds
+  A  rewire_gated                41.40 ->  41.49 (+0.09)   5 seeds
+  A  abl_dualview_ridge          41.30 ->  40.68 (-0.62)   5 seeds
+  A  rewire                      41.25 ->  41.54 (+0.29)   5 seeds
+  A  rewire_gated_maha           41.22 ->  41.29 (+0.08)   5 seeds
+  A  replay_iso                  39.98 ->  39.74 (-0.25)   5 seeds
+  A  derpp                       38.69 ->  37.84 (-0.85)   5 seeds
+  A  ranpac                      38.52 ->  39.77 (+1.24)   5 seeds
+  A  replay                      37.11 ->  36.80 (-0.31)   5 seeds
+  A  si                          34.29 ->  33.48 (-0.81)   5 seeds
+  A  ctrl_slda_input             32.92 ->  33.17 (+0.25)   5 seeds
+  A  hlop                        32.54 ->  32.30 (-0.25)   5 seeds
+  A  lwf                         32.50 ->  31.67 (-0.84)   5 seeds
+  A  ewc                         32.36 ->  30.91 (-1.45)   5 seeds
+  A  naive                       30.19 ->  29.64 (-0.55)   5 seeds
+  A  hd_memory                   29.27 ->  30.93 (+1.66)   5 seeds
+  A  ridge_input                 24.67 ->  27.49 (+2.82)   5 seeds
+  [CHECK]  stream A: the order of the 19 learners by mean accuracy is not the same: rewire_vote_gated 2 -> 3, rewire_vote 3 -> 2, rewire_gated 4 -> 5, abl_dualview_ridge 5 -> 7, rewire 6 -> 4, rewire_gated_maha 7 -> 6, replay_iso 8 -> 9, derpp 9 -> 10, ranpac 10 -> 8, ewc 16 -> 17, naive 17 -> 18, hd_memory 18 -> 16
+  C  ctrl_slda_input             80.07 ->  80.07 (+0.00)   5 seeds
+  C  joint                       78.81 ->  79.16 (+0.35)   5 seeds
+  C  rewire                      78.21 ->  78.21 (+0.00)   5 seeds
+  C  rewire_vote                 78.21 ->  78.21 (+0.00)   5 seeds
+  C  rewire_gated                76.63 ->  76.63 (+0.00)   5 seeds
+  C  rewire_gated_maha           76.63 ->  76.63 (+0.00)   5 seeds
+  C  rewire_vote_gated           76.63 ->  76.63 (+0.00)   5 seeds
+  C  derpp                       74.54 ->  75.09 (+0.55)   5 seeds
+  C  lwf                         73.35 ->  74.29 (+0.93)   5 seeds
+  C  hlop                        73.13 ->  73.05 (-0.08)   5 seeds
+  C  replay_iso                  72.85 ->  72.63 (-0.21)   5 seeds
+  C  replay                      72.53 ->  72.96 (+0.43)   5 seeds
+  C  si                          70.96 ->  71.56 (+0.60)   5 seeds
+  C  naive                       68.29 ->  68.68 (+0.39)   5 seeds
+  C  hd_memory                   68.20 ->  68.19 (-0.01)   5 seeds
+  C  abl_dualview_ridge          68.20 ->  68.20 (+0.00)   5 seeds
+  C  ewc                         68.04 ->  69.64 (+1.60)   5 seeds
+  C  ridge_input                 67.45 ->  67.50 (+0.05)   5 seeds
+  C  ranpac                      61.55 ->  61.55 (+0.00)   5 seeds
+  [CHECK]  stream C: the order of the 19 learners by mean accuracy is not the same: replay_iso 11 -> 12, replay 12 -> 11, naive 14 -> 15, hd_memory 15 -> 17, ewc 17 -> 14
+
+the largest differences of single records (unit, learner: earlier -> this):
+  A/votes3/s0/analytic         rewire_vote             45.19 ->  38.59 (-6.60)
+  A/votes3/s0/analytic         abl_dualview_ridge      43.94 ->  37.54 (-6.40)
+  A/balanced/s0/analytic       abl_dualview_ridge      43.61 ->  37.88 (-5.73)
+  A/votes10/s1/analytic        rewire                  37.40 ->  43.05 (+5.65)
+  A/votes3/s0/analytic         rewire                  43.47 ->  37.87 (-5.59)
+  A/redraw/s4/naive            naive                   24.20 ->  29.71 (+5.52)
+  A/balanced/s0/lwf            lwf                     33.38 ->  27.88 (-5.50)
+  A/votes7/s2/lwf              lwf                     31.29 ->  36.75 (+5.46)
+  A/main/s3/replay_iso         replay_iso              43.44 ->  38.20 (-5.23)
+  A/votes5/s0/analytic         ranpac                  38.94 ->  33.83 (-5.12)

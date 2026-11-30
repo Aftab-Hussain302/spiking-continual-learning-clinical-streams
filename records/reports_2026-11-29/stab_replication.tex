@@ -1,0 +1,28 @@
+% WRITTEN BY A SCRIPT (scripts/make_replication_table.py); do not edit by hand.
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Stream A} & \multicolumn{3}{c}{Stream C} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Learner & earlier run & this study & change & earlier run & this study & change \\
+\midrule
+Joint training & 42.2 & 41.9 & $-0.3$ & 78.8 & 79.2 & $+0.4$ \\
+REWIRE, vote-weighted & 41.6 & 41.9 & $+0.3$ & 78.2 & 78.2 & $+0.0$ \\
+REWIRE & 41.2 & 41.5 & $+0.3$ & 78.2 & 78.2 & $+0.0$ \\
+REWIRE-gated, vote-weighted & 41.9 & 41.8 & $-0.1$ & 76.6 & 76.6 & $+0.0$ \\
+REWIRE-gated & 41.4 & 41.5 & $+0.1$ & 76.6 & 76.6 & $+0.0$ \\
+REWIRE-gated, Mahalanobis & 41.2 & 41.3 & $+0.1$ & 76.6 & 76.6 & $+0.0$ \\
+SLDA on the inputs & 32.9 & 33.2 & $+0.2$ & 80.1 & 80.1 & $+0.0$ \\
+DER++ & 38.7 & 37.8 & $-0.8$ & 74.5 & 75.1 & $+0.5$ \\
+Iso-memory rehearsal & 40.0 & 39.7 & $-0.2$ & 72.8 & 72.6 & $-0.2$ \\
+Rehearsal, 20 per class & 37.1 & 36.8 & $-0.3$ & 72.5 & 73.0 & $+0.4$ \\
+Ridge readout, same features & 41.3 & 40.7 & $-0.6$ & 68.2 & 68.2 & $+0.0$ \\
+LwF & 32.5 & 31.7 & $-0.8$ & 73.4 & 74.3 & $+0.9$ \\
+HLOP & 32.5 & 32.3 & $-0.2$ & 73.1 & 73.0 & $-0.1$ \\
+SI & 34.3 & 33.5 & $-0.8$ & 71.0 & 71.6 & $+0.6$ \\
+Random-feature ridge & 38.5 & 39.8 & $+1.2$ & 61.6 & 61.6 & $+0.0$ \\
+EWC & 32.4 & 30.9 & $-1.5$ & 68.0 & 69.6 & $+1.6$ \\
+HD bundling & 29.3 & 30.9 & $+1.7$ & 68.2 & 68.2 & $-0.0$ \\
+Fine-tuning & 30.2 & 29.6 & $-0.5$ & 68.3 & 68.7 & $+0.4$ \\
+Ridge on the inputs & 24.7 & 27.5 & $+2.8$ & 67.4 & 67.5 & $+0.1$ \\
+\bottomrule
+\end{tabular}

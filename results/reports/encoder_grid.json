@@ -1,0 +1,178 @@
+{
+ "grid": [
+  {
+   "encoder": "delta",
+   "enc_theta": 0.5,
+   "enc_T": 50,
+   "balanced_acc": 0.5246935298976799,
+   "nrmse": 0.006233683154018645,
+   "events_per_channel_s": 185.36809017595309,
+   "fill": 0.8393912315368652
+  },
+  {
+   "encoder": "delta",
+   "enc_theta": 0.5,
+   "enc_T": 100,
+   "balanced_acc": 0.5426623489086827,
+   "nrmse": 0.006233683154018645,
+   "events_per_channel_s": 185.36809017595309,
+   "fill": 0.6823321580886841
+  },
+  {
+   "encoder": "delta",
+   "enc_theta": 0.5,
+   "enc_T": 200,
+   "balanced_acc": 0.5420467710743347,
+   "nrmse": 0.006233683154018645,
+   "events_per_channel_s": 185.36809017595309,
+   "fill": 0.5035022497177124
+  },
+  {
+   "encoder": "delta",
+   "enc_theta": 1.0,
+   "enc_T": 50,
+   "balanced_acc": 0.5525102006892363,
+   "nrmse": 0.011744742470592373,
+   "events_per_channel_s": 85.43334860703813,
+   "fill": 0.6281927824020386
+  },
+  {
+   "encoder": "delta",
+   "enc_theta": 1.0,
+   "enc_T": 100,
+   "balanced_acc": 0.5706815787901481,
+   "nrmse": 0.011744742470592373,
+   "events_per_channel_s": 85.43334860703813,
+   "fill": 0.4583030045032501
+  },
+  {
+   "encoder": "delta",
+   "enc_theta": 1.0,
+   "enc_T": 200,
+   "balanced_acc": 0.5554088779414693,
+   "nrmse": 0.011744742470592373,
+   "events_per_channel_s": 85.43334860703813,
+   "fill": 0.31235209107398987
+  },
+  {
+   "encoder": "delta",
+   "enc_theta": 2.0,
+   "enc_T": 50,
+   "balanced_acc": 0.5809139795601368,
+   "nrmse": 0.02143050674887735,
+   "events_per_channel_s": 38.3264135813783,
+   "fill": 0.3669964075088501
+  },
+  {
+   "encoder": "delta",
+   "enc_theta": 2.0,
+   "enc_T": 100,
+   "balanced_acc": 0.5814088843762875,
+   "nrmse": 0.02143050674887735,
+   "events_per_channel_s": 38.3264135813783,
+   "fill": 0.24536828696727753
+  },
+  {
+   "encoder": "delta",
+   "enc_theta": 2.0,
+   "enc_T": 200,
+   "balanced_acc": 0.5776749054590861,
+   "nrmse": 0.02143050674887735,
+   "events_per_channel_s": 38.3264135813783,
+   "fill": 0.15789347887039185
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 0.5,
+   "enc_T": 50,
+   "balanced_acc": 0.5240276923092703,
+   "nrmse": 0.03838035738905823,
+   "events_per_channel_s": 0.3991820931085044,
+   "fill": 0.004469105042517185
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 0.5,
+   "enc_T": 100,
+   "balanced_acc": 0.5253120819106698,
+   "nrmse": 0.03838035738905823,
+   "events_per_channel_s": 0.3991820931085044,
+   "fill": 0.0030854218639433384
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 0.5,
+   "enc_T": 200,
+   "balanced_acc": 0.5236005162199339,
+   "nrmse": 0.03838035738905823,
+   "events_per_channel_s": 0.3991820931085044,
+   "fill": 0.0021688994020223618
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 1.0,
+   "enc_T": 50,
+   "balanced_acc": 0.5134966899640858,
+   "nrmse": 0.05499804791188855,
+   "events_per_channel_s": 0.18402275018328446,
+   "fill": 0.0026983481366187334
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 1.0,
+   "enc_T": 100,
+   "balanced_acc": 0.5123036159202456,
+   "nrmse": 0.05499804791188855,
+   "events_per_channel_s": 0.18402275018328446,
+   "fill": 0.0018840209813788533
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 1.0,
+   "enc_T": 200,
+   "balanced_acc": 0.5119620078864197,
+   "nrmse": 0.05499804791188855,
+   "events_per_channel_s": 0.18402275018328446,
+   "fill": 0.0013394657289609313
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 2.0,
+   "enc_T": 50,
+   "balanced_acc": 0.506518736636887,
+   "nrmse": 0.0863831019550969,
+   "events_per_channel_s": 0.0844998625366569,
+   "fill": 0.0017469299491494894
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 2.0,
+   "enc_T": 100,
+   "balanced_acc": 0.5078072468750179,
+   "nrmse": 0.0863831019550969,
+   "events_per_channel_s": 0.0844998625366569,
+   "fill": 0.0012125985231250525
+  },
+  {
+   "encoder": "band",
+   "enc_theta": 2.0,
+   "enc_T": 200,
+   "balanced_acc": 0.5057354198458294,
+   "nrmse": 0.0863831019550969,
+   "events_per_channel_s": 0.0844998625366569,
+   "fill": 0.0008586733601987362
+  }
+ ],
+ "selected": {
+  "encoder": "delta",
+  "enc_theta": 2.0,
+  "enc_T": 100,
+  "balanced_acc": 0.5814088843762875,
+  "nrmse": 0.02143050674887735,
+  "events_per_channel_s": 38.3264135813783,
+  "fill": 0.24536828696727753
+ },
+ "rule": "highest balanced accuracy on the development cohort",
+ "fit_windows": 2728,
+ "test_windows": 2389
+}

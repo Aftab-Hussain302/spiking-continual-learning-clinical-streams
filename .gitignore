@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/.venv/
+/data/
+/cache/
+/runs/
+/paper_figures/
+.DS_Store
+/work/
+/cache_synth/
+# unpacked record archives (the zips are tracked)
+/records/campaign_2026-11-29/records/
+/records/campaign_2026-11-29/logs/
+/records/earlier_run_2026-11-24/clinic_final/
+/records/earlier_run_2026-11-24/cache/
+/RESULTS_CLINIC.md

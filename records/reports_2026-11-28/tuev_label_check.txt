@@ -1,0 +1,43 @@
+TUH EEG Events corpus v2.0.1: which numeric label is which class.
+Output of the checks run on the MUSICA login node on 28 November 2026, before the caches of the campaign were built
+(recordings: $DATA/datasets/tuev/v2.0.1; scripts/tuev_label_check.py reproduces all three tables in one run).
+
+--- checks 1 and 2: events per code, file names of the evaluation recordings, .rec codes against .lab labels
+files of one recording: aaaaaaar_00000001.edf, aaaaaaar_00000001.rec, aaaaaaar_00000001_ch000.htk, aaaaaaar_00000001_ch000.lab, aaaaaaar_00000001_ch001.htk, aaaaaaar_00000001_ch001.lab ...
+first lines of its .rec: ['4,10.8,11.8,6', '4,1386.3,1387.3,5', '4,1387.3,1388.3,5']
+first lines of its .lab for channel 0: [(10.8, 'bckg'), (1386.3, 'artf'), (1387.3, 'artf')]
+
+recordings read: 518
+
+1. events per numeric code, and recordings that contain the code
+   code (README name)   train events   paper    eval events   paper   | train recordings  README   eval recordings  README
+   1 (spsw)                  645      645          567      567   |           27       27              9        9
+   2 (gped)                11254     6184         4677     1998   |           51       51             28       28
+   3 (pled)                 6184    11254         1998     4677   |           48       48             33       33
+   4 (eyem)                 1070     1170          329      329   |           46       46             35       35
+   5 (artf)                11053    11053         2204     2204   |          164      164             46       46
+   6 (bckg)                53726    53726        19646    19646   |          211      211             89       89
+
+2. evaluation recordings by the class in their file name: how many events of each numeric code they hold
+   name in the file    code 1   code 2   code 3   code 4   code 5   code 6   
+   bckg                     0        0        0      308     1973    15793 
+   gped                     0     3262      245        0        0       44 
+   pled                     0     1411     1150        0        0        0 
+   spsw                   567        4      603       21      231     3809 
+
+3. numeric code in the .rec file against the written label in the .lab file of the same channel and second
+   code       artf    bckg    eyem    gped    pled    spsw
+   1             0       0       0       0       0    1212
+   2             0       0       0   15894       0       0
+   3             1       0       0       2    8026       0
+   4             0       0    1399       0       0       0
+   5         13257       0       0       0       0       0
+   6             0   73296       0       0       0       0
+   events without a .lab entry at the same channel and second: 266
+
+--- check 3: laterality of the marked channels
+code (name in the README)   marked seconds   channels per second   seconds with both halves   one-sidedness of a recording (0: both halves alike, 1: one half only)
+1 (spsw)                       187                6.5                  54.5 %        mean 0.42, median 0.33, over 36 recordings
+2 (gped)                      3249                4.9                  48.7 %        mean 0.21, median 0.14, over 79 recordings
+3 (pled)                      2739                3.0                  23.3 %        mean 0.71, median 0.76, over 81 recordings
+VERDICT: code 2 is the pattern over both halves of the head (generalized) and code 3 the one-sided pattern (lateralized), as the README of the release says. The reader is right.

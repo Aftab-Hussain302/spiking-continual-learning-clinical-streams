@@ -1,0 +1,130 @@
+==== prepare_clinic_data.py (clinical extension of 2026-11-28 complete package (h))  2026-11-29 00:26  --hms /data/PROJECT/USER/datasets/hms --out /scratch/PROJECT/USER/rewire_work/cache --workers 96 --encoder-grid
+[hospital 1] train.csv: 106800 rows, 17089 recordings; 49463 segments left after thinning to non-overlapping windows; 49143 windows read
+    left out: 0 recordings without a file, 0 that could not be read, 0 windows past the end of their recording, 320 windows with missing samples
+[A] 49143 samples from 1949 patients or cases; without a majority label: 2431
+    SZ                                             11465 samples     991 patients or cases   by site: 1: 11465   with 10 or more votes: 379
+    LPD                                             7411 samples     247 patients or cases   by site: 1: 7411   with 10 or more votes: 3384
+    GPD                                             6255 samples     225 patients or cases   by site: 1: 6255   with 10 or more votes: 3371
+    LRDA                                            4455 samples     316 patients or cases   by site: 1: 4455   with 10 or more votes: 1617
+    GRDA                                            7436 samples     718 patients or cases   by site: 1: 7436   with 10 or more votes: 2049
+    Other                                          12121 samples    1112 patients or cases   by site: 1: 12121   with 10 or more votes: 5898
+    share of windows by number of expert votes (per cent): 1-2: 13.1, 3-4: 48.4, 5-7: 4.5, 8-9: 0.0, 10-14: 16.5, 15-19: 16.3, 20-28: 1.1
+[A] hospital 1 by patient: development 194 patients (5463 windows), stream pool 1364 (34947), test 391 (8733)
+[A] encoder grid on the development cohort: 194 patients, fit on 2728 windows, scored on 2389
+  grid  delta theta 0.5  T  50   balanced accuracy  52.5 %   reconstruction error 0.006    185.4 events per channel per s    84 % of bins filled
+  grid  delta theta 0.5  T 100   balanced accuracy  54.3 %   reconstruction error 0.006    185.4 events per channel per s    68 % of bins filled
+  grid  delta theta 0.5  T 200   balanced accuracy  54.2 %   reconstruction error 0.006    185.4 events per channel per s    50 % of bins filled
+  grid  delta theta 1.0  T  50   balanced accuracy  55.3 %   reconstruction error 0.012     85.4 events per channel per s    63 % of bins filled
+  grid  delta theta 1.0  T 100   balanced accuracy  57.1 %   reconstruction error 0.012     85.4 events per channel per s    46 % of bins filled
+  grid  delta theta 1.0  T 200   balanced accuracy  55.5 %   reconstruction error 0.012     85.4 events per channel per s    31 % of bins filled
+  grid  delta theta 2.0  T  50   balanced accuracy  58.1 %   reconstruction error 0.021     38.3 events per channel per s    37 % of bins filled
+  grid  delta theta 2.0  T 100   balanced accuracy  58.1 %   reconstruction error 0.021     38.3 events per channel per s    25 % of bins filled
+  grid  delta theta 2.0  T 200   balanced accuracy  57.8 %   reconstruction error 0.021     38.3 events per channel per s    16 % of bins filled
+  grid  band  theta 0.5  T  50   balanced accuracy  52.4 %   reconstruction error 0.038      0.4 events per channel per s     0 % of bins filled
+  grid  band  theta 0.5  T 100   balanced accuracy  52.5 %   reconstruction error 0.038      0.4 events per channel per s     0 % of bins filled
+  grid  band  theta 0.5  T 200   balanced accuracy  52.4 %   reconstruction error 0.038      0.4 events per channel per s     0 % of bins filled
+  grid  band  theta 1.0  T  50   balanced accuracy  51.3 %   reconstruction error 0.055      0.2 events per channel per s     0 % of bins filled
+  grid  band  theta 1.0  T 100   balanced accuracy  51.2 %   reconstruction error 0.055      0.2 events per channel per s     0 % of bins filled
+  grid  band  theta 1.0  T 200   balanced accuracy  51.2 %   reconstruction error 0.055      0.2 events per channel per s     0 % of bins filled
+  grid  band  theta 2.0  T  50   balanced accuracy  50.7 %   reconstruction error 0.086      0.1 events per channel per s     0 % of bins filled
+  grid  band  theta 2.0  T 100   balanced accuracy  50.8 %   reconstruction error 0.086      0.1 events per channel per s     0 % of bins filled
+  grid  band  theta 2.0  T 200   balanced accuracy  50.6 %   reconstruction error 0.086      0.1 events per channel per s     0 % of bins filled
+[A] selected: delta, theta 2.0, T 100 (58.1 %)
+[A] encoder delta: theta 2.0, T 100, reconstruction error nan, nan events per channel per second, 24 % of bins hold an event
+[A] cache written in 74 s: /scratch/PROJECT/USER/rewire_work/cache/A.npz (2.93 GB), events 49143 x 100 x 32
+[A] the streams of the campaign (schedule only):
+    seed 0: 28 chunks (4 admissions, 24 returns) at sites [1]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 13; withheld: SZ; returns that had to reuse a patient: 0; development 5463; test site 1: 8733
+    seed 1: 28 chunks (4 admissions, 24 returns) at sites [1]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 12; withheld: LPD; returns that had to reuse a patient: 0; development 5463; test site 1: 8733
+    seed 2: 28 chunks (4 admissions, 24 returns) at sites [1]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 11; withheld: GPD; returns that had to reuse a patient: 0; development 5463; test site 1: 8733
+    seed 3: 28 chunks (4 admissions, 24 returns) at sites [1]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 12; withheld: LRDA; returns that had to reuse a patient: 10; development 5463; test site 1: 8733
+    seed 4: 28 chunks (4 admissions, 24 returns) at sites [1]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 11; withheld: GRDA; returns that had to reuse a patient: 7; development 5463; test site 1: 8733
+==== done in 1.5 min; caches in /scratch/PROJECT/USER/rewire_work/cache: A.npz
+==== prepare_clinic_data.py (clinical extension of 2026-11-28 complete package (h))  2026-11-29 00:28  --tuev /data/PROJECT/USER/datasets/tuev/v2.0.1 --out /scratch/PROJECT/USER/rewire_work/cache --workers 96 --tuev-label centre
+[hospital 2] 518 EDF files in 370 patient folders (eval: 159 files of 80 patients, train: 359 files of 290 patients); 1329 windows read from 510 files of 364 patients
+    left out: 0 files that could not be read, 0 without a .rec file, 0 without a readable annotation; annotation lines not readable: 0 of 113353
+    a window takes its class by the rule 'centre'; annotated seconds per class of the release (channels merged): ARTF: 1792, BCKG: 4062, EYEM: 360, GPED: 1699, PLED: 1520, SPSW: 118
+    annotated seconds that are not the centre of a window, closer than a window: Other: 3651, GPD: 1351, LPD: 1080, SPSW: 69
+    annotated seconds that are not the centre of a window, window past the recording: Other: 900, LPD: 196, GPD: 93, SPSW: 11
+    annotated seconds that are not the centre of a window, two patterns: two patterns: 3, LPD: 2
+    sampling rates (Hz): 250: 518 files; read by: pyedflib: 518; physical dimension: uV: 518
+    spread of the windows (1.4826 x median absolute deviation, per recording): median 7.1 microvolts, 5th to 95th percentile 3.7 to 18.4
+[B] hospital 1 taken from /scratch/PROJECT/USER/rewire_work/cache/A.npz: 49143 windows
+[B] 50472 samples from 2313 patients or cases; without a majority label: 2431
+    SZ                                             11465 samples     991 patients or cases   by site: 1: 11465   with 10 or more votes: 379
+    LPD                                             7650 samples     293 patients or cases   by site: 1: 7411, 2: 239   with 10 or more votes: 3384
+    GPD                                             6507 samples     275 patients or cases   by site: 1: 6255, 2: 252   with 10 or more votes: 3371
+    LRDA                                            4455 samples     316 patients or cases   by site: 1: 4455   with 10 or more votes: 1617
+    GRDA                                            7436 samples     718 patients or cases   by site: 1: 7436   with 10 or more votes: 2049
+    Other                                          12921 samples    1419 patients or cases   by site: 1: 12121, 2: 800   with 10 or more votes: 5898
+    SPSW                                              38 samples      27 patients or cases   by site: 2: 38   with 10 or more votes: 0
+    share of windows by number of expert votes (per cent): 1-2: 15.4, 3-4: 47.1, 5-7: 4.4, 8-9: 0.0, 10-14: 16.1, 15-19: 15.9, 20-28: 1.1
+[B] hospital 1 by patient: development 194 patients (5463 windows), stream pool 1364 (34947), test 391 (8733)
+[B] encoder delta: theta 2.0, T 100, reconstruction error nan, nan events per channel per second, 24 % of bins hold an event
+[B] cache written in 26 s: /scratch/PROJECT/USER/rewire_work/cache/B.npz (3.01 GB), events 50472 x 100 x 32
+[B] the streams of the campaign (schedule only):
+    seed 0: 42 chunks (5 admissions, 37 returns) at sites [1, 2]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 12; withheld: SZ; returns that had to reuse a patient: 112; development 5463; test site 1: 8733, site 2: 258
+    seed 1: 42 chunks (5 admissions, 37 returns) at sites [1, 2]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 12; withheld: LRDA; returns that had to reuse a patient: 95; development 5463; test site 1: 8733, site 2: 258
+    seed 2: 42 chunks (5 admissions, 37 returns) at sites [1, 2]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 11; withheld: GRDA; returns that had to reuse a patient: 111; development 5463; test site 1: 8733, site 2: 258
+    seed 3: 42 chunks (5 admissions, 37 returns) at sites [1, 2]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 11; withheld: SZ; returns that had to reuse a patient: 108; development 5463; test site 1: 8733, site 2: 258
+    seed 4: 42 chunks (5 admissions, 37 returns) at sites [1, 2]; samples per chunk 80 to 120 (median 120); patients or cases per chunk at least 11; withheld: LRDA; returns that had to reuse a patient: 114; development 5463; test site 1: 8733, site 2: 258
+==== done in 0.7 min; caches in /scratch/PROJECT/USER/rewire_work/cache: A.npz, B.npz
+==== prepare_clinic_data.py (clinical extension of 2026-11-28 complete package (h))  2026-11-29 00:28  --driams /data/PROJECT/USER/datasets/driams --out /scratch/PROJECT/USER/rewire_work/cache --workers 96
+[spectra] 18487 panel spectra listed in the tables, 18487 read, 0 missing or unreadable
+    A 2015: 3198 rows, 218 panel spectra (0 dated; dates: no acquisition_date column); case identifier: code (one case per spectrum)
+        columns besides the drugs: code, species, laboratory_species
+        Escherichia coli | Ceftriaxone: susceptible 70, resistant or intermediate 27
+        Klebsiella pneumoniae | Ceftriaxone: susceptible 36, resistant or intermediate 11
+        Staphylococcus aureus | Oxacillin: susceptible 58, resistant or intermediate 16
+    A 2016: 34868 rows, 3216 panel spectra (0 dated; dates: no acquisition_date column); case identifier: code (one case per spectrum); other label values, left out: {'I(1), S(1)': 8, 'R(1), S(1)': 2}
+        columns besides the drugs: code, species, laboratory_species
+        Escherichia coli | Ceftriaxone: susceptible 1046, resistant or intermediate 338
+        Klebsiella pneumoniae | Ceftriaxone: susceptible 616, resistant or intermediate 149
+        Staphylococcus aureus | Oxacillin: susceptible 804, resistant or intermediate 263
+    A 2017: 43122 rows, 4812 panel spectra (0 dated; dates: no acquisition_date column); case identifier: code (one case per spectrum); other label values, left out: {'R(1), S(1)': 11, 'I(1), S(1)': 1}
+        columns besides the drugs: code, species, laboratory_species
+        Escherichia coli | Ceftriaxone: susceptible 1629, resistant or intermediate 465
+        Klebsiella pneumoniae | Ceftriaxone: susceptible 1092, resistant or intermediate 181
+        Staphylococcus aureus | Oxacillin: susceptible 1174, resistant or intermediate 271
+    A 2018: 30069 rows, 3365 panel spectra (0 dated; dates: no acquisition_date column); case identifier: code (one case per spectrum); other label values, left out: {'R(1), S(1)': 10}
+        columns besides the drugs: code, species, laboratory_species
+        Escherichia coli | Ceftriaxone: susceptible 1130, resistant or intermediate 256
+        Klebsiella pneumoniae | Ceftriaxone: susceptible 667, resistant or intermediate 108
+        Staphylococcus aureus | Oxacillin: susceptible 1028, resistant or intermediate 176
+    B 2018: 5897 rows, 711 panel spectra (0 dated; dates: no acquisition_date column); case identifier: code (one case per spectrum)
+        columns besides the drugs: species, code, combined_code
+        Escherichia coli | Ceftriaxone: susceptible 168, resistant or intermediate 45
+        Klebsiella pneumoniae | Ceftriaxone: susceptible 134, resistant or intermediate 18
+        Staphylococcus aureus | Oxacillin: susceptible 325, resistant or intermediate 21
+    C 2018: 4696 rows, 2020 panel spectra (0 dated; dates: no acquisition_date column); case identifier: code (one case per spectrum)
+        columns besides the drugs: species, code
+        Escherichia coli | Ceftriaxone: susceptible 765, resistant or intermediate 151
+        Klebsiella pneumoniae | Ceftriaxone: susceptible 311, resistant or intermediate 55
+        Staphylococcus aureus | Oxacillin: susceptible 697, resistant or intermediate 41
+    D 2018: 10436 rows, 4145 panel spectra (0 dated; dates: no acquisition_date column); case identifier: code (one case per spectrum)
+        columns besides the drugs: code, species, genus
+        Escherichia coli | Ceftriaxone: susceptible 1796, resistant or intermediate 198
+        Klebsiella pneumoniae | Ceftriaxone: susceptible 2028, resistant or intermediate 123
+        Staphylococcus aureus | Oxacillin: susceptible 0, resistant or intermediate 0
+[C] 18487 samples from 18487 patients or cases; without a majority label: 0
+    Escherichia coli | Ceftriaxone | R              1480 samples    1480 patients or cases   by site: 1: 1086, 2: 45, 3: 151, 4: 198
+    Escherichia coli | Ceftriaxone | S              6604 samples    6604 patients or cases   by site: 1: 3875, 2: 168, 3: 765, 4: 1796
+    Klebsiella pneumoniae | Ceftriaxone | R          645 samples     645 patients or cases   by site: 1: 449, 2: 18, 3: 55, 4: 123
+    Klebsiella pneumoniae | Ceftriaxone | S         4884 samples    4884 patients or cases   by site: 1: 2411, 2: 134, 3: 311, 4: 2028
+    Staphylococcus aureus | Oxacillin | R            788 samples     788 patients or cases   by site: 1: 726, 2: 21, 3: 41
+    Staphylococcus aureus | Oxacillin | S           4086 samples    4086 patients or cases   by site: 1: 3064, 2: 325, 3: 697
+    laboratory A: 11611 spectra, 11611 cases, 0 with an acquisition date; 48 time steps:
+      2015-01: 17 (0 dated)  2015-02: 19 (0 dated)  2015-03: 17 (0 dated)  2015-04: 16 (0 dated)  2015-05: 18 (0 dated)  2015-06: 23 (0 dated)  2015-07: 17 (0 dated)  2015-08: 23 (0 dated)  2015-09: 13 (0 dated)  2015-10: 16 (0 dated)  2015-11: 23 (0 dated)  2015-12: 16 (0 dated)  2016-01: 270 (0 dated)  2016-02: 267 (0 dated)  2016-03: 274 (0 dated)  2016-04: 295 (0 dated)  2016-05: 293 (0 dated)  2016-06: 248 (0 dated)  2016-07: 228 (0 dated)  2016-08: 261 (0 dated)  2016-09: 279 (0 dated)  2016-10: 259 (0 dated)  2016-11: 272 (0 dated)  2016-12: 270 (0 dated)  2017-01: 387 (0 dated)  2017-02: 380 (0 dated)  2017-03: 388 (0 dated)  2017-04: 388 (0 dated)  2017-05: 428 (0 dated)  2017-06: 429 (0 dated)  2017-07: 411 (0 dated)  2017-08: 419 (0 dated)  2017-09: 391 (0 dated)  2017-10: 418 (0 dated)  2017-11: 390 (0 dated)  2017-12: 383 (0 dated)  2018-01: 270 (0 dated)  2018-02: 284 (0 dated)  2018-03: 295 (0 dated)  2018-04: 290 (0 dated)  2018-05: 263 (0 dated)  2018-06: 284 (0 dated)  2018-07: 256 (0 dated)  2018-08: 310 (0 dated)  2018-09: 276 (0 dated)  2018-10: 283 (0 dated)  2018-11: 262 (0 dated)  2018-12: 292 (0 dated)
+    laboratory B: 711 spectra, 711 cases, 0 with an acquisition date
+    laboratory C: 2020 spectra, 2020 cases, 0 with an acquisition date
+    laboratory D: 4145 spectra, 4145 cases, 0 with an acquisition date
+[C] NOTE: 11611 spectra of laboratory A have no acquisition date. They keep the order of the years and were placed inside their year by a fixed draw (see calendar_time). Tell the methods text.
+[C] development data: the first 14 months of laboratory A (2015-01 to 2016-02): 755 spectra   NOTE: more than the 3 months of the plan were needed to reach 512 spectra; the Methods must say so; the stream then runs over 34 months and the other laboratories
+[C] cache written in 1 s: /scratch/PROJECT/USER/rewire_work/cache/C.npz (0.41 GB)
+[C] the streams of the campaign (schedule only):
+    seed 0: 37 chunks (1 admissions, 36 returns) at sites [1, 2, 3, 4]; samples per chunk 160 to 600 (median 214); patients or cases per chunk at least 160; withheld: E. coli | Ceftriaxone | R; returns that had to reuse a patient: 0; development 755; test site 1: 2174, site 2: 142, site 3: 404, site 4: 829
+    seed 1: 37 chunks (1 admissions, 36 returns) at sites [1, 2, 3, 4]; samples per chunk 129 to 600 (median 157); patients or cases per chunk at least 129; withheld: E. coli | Ceftriaxone | S; returns that had to reuse a patient: 0; development 755; test site 1: 2174, site 2: 142, site 3: 404, site 4: 829
+    seed 2: 37 chunks (1 admissions, 36 returns) at sites [1, 2, 3, 4]; samples per chunk 171 to 600 (median 228); patients or cases per chunk at least 171; withheld: K. pn. | Ceftriaxone | R; returns that had to reuse a patient: 0; development 755; test site 1: 2174, site 2: 142, site 3: 404, site 4: 829
+    seed 3: 37 chunks (1 admissions, 36 returns) at sites [1, 2, 3, 4]; samples per chunk 146 to 600 (median 189); patients or cases per chunk at least 146; withheld: K. pn. | Ceftriaxone | S; returns that had to reuse a patient: 0; development 755; test site 1: 2174, site 2: 142, site 3: 404, site 4: 829
+    seed 4: 37 chunks (1 admissions, 36 returns) at sites [1, 2, 3, 4]; samples per chunk 172 to 600 (median 222); patients or cases per chunk at least 172; withheld: S. aureus | Oxacillin | R; returns that had to reuse a patient: 0; development 755; test site 1: 2174, site 2: 142, site 3: 404, site 4: 829
+    seed 0, chunk by chunk (month or laboratory: samples, classes present): 2016-03: 203, 5  2016-04: 212, 5  2016-05: 209, 5  2016-06: 169, 5  2016-07: 160, 5  2016-08: 181, 5  2016-09: 203, 5  2016-10: 191, 5  2016-11: 186, 5  2016-12: 199, 5  2017-01: 279, 5  2017-02: 271, 5  2017-03: 278, 5  2017-04: 281, 5  2017-05: 316, 5  2017-06: 308, 5  2017-07: 294, 5  2017-08: 314, 5  2017-09: 283, 5  2017-10: 299, 5  2017-11: 274, 5  2017-12: 278, 5  2018-01: 198, 5  2018-02: 205, 5  2018-03: 216, 5  2018-04: 217, 5  2018-05: 195, 5  2018-06: 210, 5  2018-07: 194, 5  2018-08: 230, 5  2018-09: 205, 5  2018-10: 206, 5  2018-11: 198, 5  2018-12: 214, 5  lab B: 534, 5  lab C: 600, 5  lab D: 600, 3
+==== done in 0.1 min; caches in /scratch/PROJECT/USER/rewire_work/cache: A.npz, B.npz, C.npz

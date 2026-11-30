@@ -1,0 +1,1102 @@
+{
+ "0": {
+  "chunks": 37,
+  "admissions": 1,
+  "returns": 36,
+  "sites": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "chunks_by_site": {
+   "1": 34,
+   "2": 1,
+   "3": 1,
+   "4": 1
+  },
+  "samples_min": 160,
+  "samples_max": 600,
+  "patients_min": 160,
+  "reused": 0,
+  "reused_by_site_and_class": {},
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "E. coli | Ceftriaxone | R"
+  ],
+  "test": {
+   "1": 2174,
+   "2": 142,
+   "3": 404,
+   "4": 829
+  },
+  "test_by_class": {},
+  "schedule": [
+   [
+    "",
+    "intro",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    2
+   ],
+   [
+    "",
+    "recur",
+    3
+   ],
+   [
+    "",
+    "recur",
+    4
+   ]
+  ]
+ },
+ "1": {
+  "chunks": 37,
+  "admissions": 1,
+  "returns": 36,
+  "sites": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "chunks_by_site": {
+   "1": 34,
+   "2": 1,
+   "3": 1,
+   "4": 1
+  },
+  "samples_min": 129,
+  "samples_max": 600,
+  "patients_min": 129,
+  "reused": 0,
+  "reused_by_site_and_class": {},
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "E. coli | Ceftriaxone | S"
+  ],
+  "test": {
+   "1": 2174,
+   "2": 142,
+   "3": 404,
+   "4": 829
+  },
+  "test_by_class": {},
+  "schedule": [
+   [
+    "",
+    "intro",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    2
+   ],
+   [
+    "",
+    "recur",
+    3
+   ],
+   [
+    "",
+    "recur",
+    4
+   ]
+  ]
+ },
+ "2": {
+  "chunks": 37,
+  "admissions": 1,
+  "returns": 36,
+  "sites": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "chunks_by_site": {
+   "1": 34,
+   "2": 1,
+   "3": 1,
+   "4": 1
+  },
+  "samples_min": 171,
+  "samples_max": 600,
+  "patients_min": 171,
+  "reused": 0,
+  "reused_by_site_and_class": {},
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "K. pn. | Ceftriaxone | R"
+  ],
+  "test": {
+   "1": 2174,
+   "2": 142,
+   "3": 404,
+   "4": 829
+  },
+  "test_by_class": {},
+  "schedule": [
+   [
+    "",
+    "intro",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    2
+   ],
+   [
+    "",
+    "recur",
+    3
+   ],
+   [
+    "",
+    "recur",
+    4
+   ]
+  ]
+ },
+ "3": {
+  "chunks": 37,
+  "admissions": 1,
+  "returns": 36,
+  "sites": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "chunks_by_site": {
+   "1": 34,
+   "2": 1,
+   "3": 1,
+   "4": 1
+  },
+  "samples_min": 146,
+  "samples_max": 600,
+  "patients_min": 146,
+  "reused": 0,
+  "reused_by_site_and_class": {},
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "K. pn. | Ceftriaxone | S"
+  ],
+  "test": {
+   "1": 2174,
+   "2": 142,
+   "3": 404,
+   "4": 829
+  },
+  "test_by_class": {},
+  "schedule": [
+   [
+    "",
+    "intro",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    2
+   ],
+   [
+    "",
+    "recur",
+    3
+   ],
+   [
+    "",
+    "recur",
+    4
+   ]
+  ]
+ },
+ "4": {
+  "chunks": 37,
+  "admissions": 1,
+  "returns": 36,
+  "sites": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "chunks_by_site": {
+   "1": 34,
+   "2": 1,
+   "3": 1,
+   "4": 1
+  },
+  "samples_min": 172,
+  "samples_max": 600,
+  "patients_min": 172,
+  "reused": 0,
+  "reused_by_site_and_class": {},
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "S. aureus | Oxacillin | R"
+  ],
+  "test": {
+   "1": 2174,
+   "2": 142,
+   "3": 404,
+   "4": 829
+  },
+  "test_by_class": {},
+  "schedule": [
+   [
+    "",
+    "intro",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    1
+   ],
+   [
+    "",
+    "recur",
+    2
+   ],
+   [
+    "",
+    "recur",
+    3
+   ],
+   [
+    "",
+    "recur",
+    4
+   ]
+  ]
+ }
+}

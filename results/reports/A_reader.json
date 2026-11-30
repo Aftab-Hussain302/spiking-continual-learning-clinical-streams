@@ -1,0 +1,11 @@
+{
+ "rows_in_train_csv": 106800,
+ "recordings": 17089,
+ "segments_after_thinning": 49463,
+ "windows": 49143,
+ "recordings_missing": 0,
+ "recordings_failed": 0,
+ "windows_past_the_end": 0,
+ "windows_with_missing_samples": 320,
+ "failures": []
+}

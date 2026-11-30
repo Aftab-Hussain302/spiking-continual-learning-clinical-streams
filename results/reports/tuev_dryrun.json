@@ -1,0 +1,521 @@
+{
+ "root": "/data/PROJECT/USER/datasets/tuev/v2.0.1",
+ "recordings": {
+  "eval": 159,
+  "train": 359
+ },
+ "patient_folders": {
+  "eval": 80,
+  "train": 290
+ },
+ "without_rec": 0,
+ "events": {
+  "eval": {
+   "bckg": 19646,
+   "artf": 2204,
+   "eyem": 329,
+   "gped": 4677,
+   "pled": 1998,
+   "spsw": 567
+  },
+  "train": {
+   "bckg": 53726,
+   "artf": 11053,
+   "eyem": 1070,
+   "spsw": 645,
+   "pled": 6184,
+   "gped": 11254
+  }
+ },
+ "headers": {
+  "rates": {
+   "250": 518
+  },
+  "hours": 148.7447222222222,
+  "dimensions": {
+   "uV": 9842
+  },
+  "unreadable": 0,
+  "without_montage": 0
+ },
+ "release_classes": {
+  "spsw": {
+   "recordings": 36,
+   "patients": 36
+  },
+  "gped": {
+   "recordings": 79,
+   "patients": 52
+  },
+  "pled": {
+   "recordings": 81,
+   "patients": 49
+  },
+  "eyem": {
+   "recordings": 81,
+   "patients": 75
+  },
+  "artf": {
+   "recordings": 210,
+   "patients": 176
+  },
+  "bckg": {
+   "recordings": 300,
+   "patients": 275
+  }
+ },
+ "planned": {
+  "centre": {
+   "windows": 1329,
+   "by_class": {
+    "spsw": 38,
+    "gpd": 252,
+    "lpd": 239,
+    "other": 800
+   },
+   "patients_by_class": {
+    "spsw": 27,
+    "gpd": 50,
+    "lpd": 46,
+    "other": 307
+   },
+   "left_out": {
+    "closer_than_a_window": {
+     "other": 3651,
+     "gpd": 1351,
+     "lpd": 1080,
+     "spsw": 69
+    },
+    "window_past_the_recording": {
+     "other": 900,
+     "gpd": 93,
+     "lpd": 196,
+     "spsw": 11
+    },
+    "two_patterns": {
+     "two patterns": 3,
+     "lpd": 2
+    }
+   },
+   "annotated_seconds": {
+    "bckg": 4062,
+    "artf": 1792,
+    "eyem": 360,
+    "gped": 1699,
+    "pled": 1520,
+    "spsw": 118
+   },
+   "other_windows_holding_a_pattern": 20,
+   "other_windows_by_central_second": {
+    "eyem": 134,
+    "bckg": 449,
+    "artf": 217
+   }
+  },
+  "window": {
+   "windows": 1326,
+   "by_class": {
+    "spsw": 49,
+    "gpd": 259,
+    "lpd": 241,
+    "other": 777
+   },
+   "patients_by_class": {
+    "spsw": 35,
+    "gpd": 50,
+    "lpd": 46,
+    "other": 297
+   },
+   "left_out": {
+    "closer_than_a_window": {
+     "other": 3639,
+     "gpd": 1351,
+     "lpd": 1074,
+     "spsw": 68
+    },
+    "window_past_the_recording": {
+     "other": 899,
+     "gpd": 93,
+     "lpd": 192,
+     "spsw": 11
+    },
+    "two_patterns": {
+     "gpd": 1,
+     "lpd": 13,
+     "two patterns": 3,
+     "spsw": 1,
+     "other": 1
+    },
+    "pattern_at_the_rim": {
+     "other": 13
+    }
+   },
+   "annotated_seconds": {
+    "bckg": 4062,
+    "artf": 1792,
+    "eyem": 360,
+    "gped": 1699,
+    "pled": 1520,
+    "spsw": 118
+   },
+   "other_windows_holding_a_pattern": 0,
+   "other_windows_by_central_second": {
+    "eyem": 133,
+    "bckg": 443,
+    "artf": 201
+   }
+  },
+  "pattern": {
+   "windows": 1322,
+   "by_class": {
+    "spsw": 48,
+    "gpd": 255,
+    "lpd": 241,
+    "other": 778
+   },
+   "patients_by_class": {
+    "spsw": 35,
+    "gpd": 50,
+    "lpd": 46,
+    "other": 298
+   },
+   "left_out": {
+    "closer_than_a_window": {
+     "other": 3537,
+     "gpd": 1347,
+     "lpd": 1071,
+     "spsw": 58
+    },
+    "window_past_the_recording": {
+     "other": 891,
+     "gpd": 93,
+     "lpd": 192,
+     "spsw": 11
+    },
+    "pattern_in_the_window": {
+     "other": 145
+    },
+    "two_patterns": {
+     "gpd": 1,
+     "lpd": 13,
+     "two patterns": 3,
+     "spsw": 1
+    }
+   },
+   "annotated_seconds": {
+    "bckg": 4062,
+    "artf": 1792,
+    "eyem": 360,
+    "gped": 1699,
+    "pled": 1520,
+    "spsw": 118
+   },
+   "other_windows_holding_a_pattern": 0,
+   "other_windows_by_central_second": {
+    "eyem": 133,
+    "bckg": 443,
+    "artf": 202
+   }
+  }
+ },
+ "cohorts": {
+  "centre": {
+   "develop.": {
+    "spsw": 2,
+    "gpd": 24,
+    "lpd": 25,
+    "other": 80
+   },
+   "pool": {
+    "spsw": 31,
+    "gpd": 152,
+    "lpd": 174,
+    "other": 583
+   },
+   "test": {
+    "spsw": 5,
+    "gpd": 76,
+    "lpd": 40,
+    "other": 137
+   }
+  },
+  "window": {
+   "develop.": {
+    "spsw": 7,
+    "gpd": 22,
+    "lpd": 25,
+    "other": 84
+   },
+   "pool": {
+    "spsw": 35,
+    "gpd": 153,
+    "lpd": 174,
+    "other": 561
+   },
+   "test": {
+    "spsw": 7,
+    "gpd": 84,
+    "lpd": 42,
+    "other": 132
+   }
+  },
+  "pattern": {
+   "develop.": {
+    "spsw": 7,
+    "gpd": 21,
+    "lpd": 25,
+    "other": 85
+   },
+   "pool": {
+    "spsw": 35,
+    "gpd": 150,
+    "lpd": 174,
+    "other": 561
+   },
+   "test": {
+    "spsw": 6,
+    "gpd": 84,
+    "lpd": 42,
+    "other": 132
+   }
+  }
+ },
+ "chunks_the_pool_fills": {
+  "centre": {
+   "spsw": 0,
+   "gpd": 1,
+   "lpd": 2,
+   "other": 7
+  },
+  "window": {
+   "spsw": 0,
+   "gpd": 1,
+   "lpd": 2,
+   "other": 6
+  },
+  "pattern": {
+   "spsw": 0,
+   "gpd": 1,
+   "lpd": 2,
+   "other": 6
+  }
+ },
+ "readers_compared": {
+  "n": 12,
+  "largest_difference_uv": 0.0,
+  "refused": 0
+ },
+ "reader": {
+  "recordings": 518,
+  "patients": 370,
+  "windows": 1329,
+  "recordings_failed": 0,
+  "recordings_without_rec": 0,
+  "recordings_without_events": 0,
+  "failures": [],
+  "label_rule": "centre",
+  "recordings_by_partition": {
+   "eval": 159,
+   "train": 359
+  },
+  "patients_by_partition": {
+   "eval": 80,
+   "train": 290
+  },
+  "recordings_with_windows": 510,
+  "patients_with_windows": 364,
+  "events": 113353,
+  "unreadable_lines": 0,
+  "annotated_seconds": {
+   "bckg": 4062,
+   "artf": 1792,
+   "eyem": 360,
+   "gped": 1699,
+   "pled": 1520,
+   "spsw": 118
+  },
+  "seconds_left_out": {
+   "closer_than_a_window": {
+    "other": 3651,
+    "gpd": 1351,
+    "lpd": 1080,
+    "spsw": 69
+   },
+   "window_past_the_recording": {
+    "other": 900,
+    "gpd": 93,
+    "lpd": 196,
+    "spsw": 11
+   },
+   "two_patterns": {
+    "two patterns": 3,
+    "lpd": 2
+   }
+  },
+  "readers": {
+   "pyedflib": 518
+  },
+  "sampling_rates": {
+   "250": 518
+  },
+  "dimensions": {
+   "uV": 518
+  },
+  "windows_by_class": {
+   "other": 800,
+   "gpd": 252,
+   "lpd": 239,
+   "spsw": 38
+  },
+  "window_spread_uv": {
+   "median": 7.055380582809448,
+   "low": 3.6583885073661806,
+   "high": 18.36655826568603
+  },
+  "refused_by_a_reader": [],
+  "census": {
+   "windows": 1329,
+   "patients": 364,
+   "windows_without_majority": 0,
+   "per_class": {
+    "lpd": {
+     "windows": 239,
+     "patients": 46,
+     "windows_10_votes": 0,
+     "by_site": {
+      "2": 239
+     }
+    },
+    "gpd": {
+     "windows": 252,
+     "patients": 50,
+     "windows_10_votes": 0,
+     "by_site": {
+      "2": 252
+     }
+    },
+    "other": {
+     "windows": 800,
+     "patients": 307,
+     "windows_10_votes": 0,
+     "by_site": {
+      "2": 800
+     }
+    },
+    "spsw": {
+     "windows": 38,
+     "patients": 27,
+     "windows_10_votes": 0,
+     "by_site": {
+      "2": 38
+     }
+    }
+   },
+   "by_site": {
+    "2": 1329
+   },
+   "patients_by_site": {
+    "2": 364
+   },
+   "votes": {
+    "1-2": 100.0,
+    "3-4": 0.0,
+    "5-7": 0.0,
+    "8-9": 0.0,
+    "10-14": 0.0,
+    "15-19": 0.0,
+    "20-28": 0.0
+   }
+  }
+ },
+ "verdicts": [
+  {
+   "level": "ok",
+   "text": "edf/eval: 159 recordings (published: 159)"
+  },
+  {
+   "level": "ok",
+   "text": "edf/train: 359 recordings (published: 359)"
+  },
+  {
+   "level": "ok",
+   "text": "folder names that occur in both partitions: 0"
+  },
+  {
+   "level": "ok",
+   "text": "recordings without a .rec file beside them: 0"
+  },
+  {
+   "level": "ok",
+   "text": "annotation lines read: 113353, not readable: 0"
+  },
+  {
+   "level": "ok",
+   "text": "label codes outside 1 to 6: none"
+  },
+  {
+   "level": "ok",
+   "text": "events are one second long in 99.2 % of the rows (the reader assigns an event to the second that holds its midpoint; a longer event to every second it covers)"
+  },
+  {
+   "level": "CHECK",
+   "text": "edf/train: events per class against the published table: the largest difference of a class is 82.0 % (all events: 83932 here, 84032 published); the table describes the first release, so a later version may differ: say in the Methods which version was read"
+  },
+  {
+   "level": "CHECK",
+   "text": "edf/eval: events per class against the published table: the largest difference of a class is 134.1 % (all events: 29421 here, 29421 published); the table describes the first release, so a later version may differ: say in the Methods which version was read"
+  },
+  {
+   "level": "ok",
+   "text": "headers that the plain reader could not read: 0"
+  },
+  {
+   "level": "ok",
+   "text": "recordings that lack an electrode of the 16-derivation montage: 0"
+  },
+  {
+   "level": "ok",
+   "text": "physical dimension of the electrode channels: uV"
+  },
+  {
+   "level": "ok",
+   "text": "recordings shorter than one 10-s window: 0 of 518 (they give no window)"
+  },
+  {
+   "level": "ok",
+   "text": "windows per class of hospital 2: SPSW 38, GPD 252, LPD 239, Other 800"
+  },
+  {
+   "level": "CHECK",
+   "text": "windows labelled Other that hold an annotated pattern away from their centre: 20 of 800 (2.5 %); the rules 'window' and 'pattern' do not give such windows (tables above). Decide before the cache of stream B is built: --tuev-label of scripts/prepare_clinic_data.py and scripts/run_everything.py, TUEV_LABEL for the batch job"
+  },
+  {
+   "level": "ok",
+   "text": "pattern windows: 529 from 3337 annotated pattern seconds (windows may not overlap, so at most one in 10 consecutive seconds)"
+  },
+  {
+   "level": "CHECK",
+   "text": "classes whose pool cannot fill one chunk without drawing a patient twice: SPSW: the stream then repeats windows inside the chunk (reported as chunks with repeated windows when the cache is built). Options to weigh before training: another rule (tables above), or shorter chunks for hospital 2; either is stated in the Methods"
+  },
+  {
+   "level": "CHECK",
+   "text": "test windows of hospital 2 per class: SPSW 5, GPD 76, LPD 40, Other 137: a class with fewer than 20 test windows gives a recall with a wide interval"
+  },
+  {
+   "level": "ok",
+   "text": "plain reader against pyedflib on 12 recordings: largest difference 0.00e+00 microvolts; refused by pyedflib: 0 (those are read by the next reader in line)"
+  },
+  {
+   "level": "ok",
+   "text": "recordings the reader could not read: 0 of 518"
+  },
+  {
+   "level": "ok",
+   "text": "windows read against windows planned from the headers: SPSW 38/38, GPD 252/252, LPD 239/239, Other 800/800"
+  },
+  {
+   "level": "ok",
+   "text": "spread of the windows (1.4826 x median absolute deviation, per recording): median 7.1 microvolts, 5th to 95th percentile 3.7 to 18.4; give --cache to compare with hospital 1"
+  }
+ ]
+}

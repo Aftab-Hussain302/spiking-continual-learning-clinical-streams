@@ -1,0 +1,13 @@
+% WRITTEN BY A SCRIPT (paperkit.table_ops); do not edit by hand.
+\tabfont
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.19\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}r>{\raggedleft\arraybackslash}p{0.17\textwidth}>{\raggedleft\arraybackslash}p{0.14\textwidth}@{}}
+\toprule
+Operation & Compared with & Trials & Largest relative difference of the readout & Identical test predictions (\%) \\
+\midrule
+Order of writing & the same samples in stream order & 100 & $5.9\times10^{-7}$ & 99.9 \\
+Site addition & one memory written with both hospitals & 5 & $3.6\times10^{-7}$ & 99.9 \\
+Patient deletion & a memory refitted without the patient & 500 & $7.2\times10^{-8}$ & 99.9 \\
+Patient deletion, integer sums & a memory refitted without the patient & 100 & 0 (bit-identical) & 100.0 \\
+Vote-weighted write & a discriminant fitted with fractional class membership & 5 & $5.6\times10^{-15}$ & 100.0 \\
+\bottomrule
+\end{tabular*}

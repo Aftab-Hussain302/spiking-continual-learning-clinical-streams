@@ -1,0 +1,13 @@
+{
+ "encoder": "delta",
+ "theta": 2.0,
+ "T": 100,
+ "nrmse": NaN,
+ "events_per_channel_s": NaN,
+ "fill": 0.24444152414798737,
+ "enc_theta": 2.0,
+ "enc_T": 100,
+ "scale": 11.015254020690918,
+ "band_scale": null,
+ "chosen_by": "encoder grid"
+}

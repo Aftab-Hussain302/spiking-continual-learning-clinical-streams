@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these records, please cite the article (in preparation) or, until it is published, this repository."
+title: "Spiking continual learning when diagnoses return in new patients: code, run records and results"
+authors:
+  - family-names: Hussain
+    given-names: Aftab
+    affiliation: "Institute of Pervasive Computing, Johannes Kepler University Linz"
+  - family-names: Ferscha
+    given-names: Alois
+    affiliation: "Institute of Pervasive Computing, Johannes Kepler University Linz"
+license: Apache-2.0
+date-released: 2026-11-29
+repository-code: "https://github.com/Aftab-Hussain302/spiking-continual-learning-clinical-streams"
+keywords:
+  - continual learning
+  - class-incremental learning with repetition
+  - spiking neural networks
+  - neuromorphic computing
+  - electroencephalography
+  - clinical machine learning
+  - machine unlearning
+preferred-citation:
+  type: unpublished
+  title: "Spiking continual learning when diagnoses return in new patients"
+  authors:
+    - family-names: Hussain
+      given-names: Aftab
+    - family-names: Ferscha
+      given-names: Alois
+  year: 2026
+  notes: "Manuscript in preparation"

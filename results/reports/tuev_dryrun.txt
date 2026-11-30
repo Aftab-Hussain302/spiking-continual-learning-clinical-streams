@@ -1,0 +1,145 @@
+==== TUEV dry run (clinical extension of 2026-11-28 complete package (h))  2026-11-28 21:47  /data/PROJECT/USER/datasets/tuev/v2.0.1
+
+1. Layout
+   files by kind: _chNNN.htk: 11396, _chNNN.lab: 11396, .edf: 518, .rec: 518, .txt: 1, (none): 1   (all: 23830)
+   edf/eval: 159 recordings in 80 patient folders (recordings per folder: 1 to 5, median 2); a folder is named like '000', a recording like 'bckg_000_a_.edf'
+  [ok]     edf/eval: 159 recordings (published: 159)
+   edf/train: 359 recordings in 290 patient folders (recordings per folder: 1 to 7, median 1); a folder is named like 'aaaaaaar', a recording like 'aaaaaaar_00000001.edf'
+  [ok]     edf/train: 359 recordings (published: 359)
+  [ok]     folder names that occur in both partitions: 0
+  [ok]     recordings without a .rec file beside them: 0
+   a .rec file as it is written (edf/eval/000/bckg_000_a_.rec):
+       19,28.6,29.6,6
+       19,29.6,30.6,6
+       19,30.6,31.6,6
+   a per-channel .lab file as it is written (bckg_000_a__ch000.lab; 22 such files for this recording; the reader does not use them):
+       15760000	15860000	artf
+       15860000	15960000	artf
+       15960000	16060000	artf
+
+2. Annotations (.rec files: channel, start in seconds, stop in seconds, label code)
+   113353 events in 518 files; lines that could not be read: 0; label codes: 1: 1212, 2: 15931, 3: 8182, 4: 1399, 5: 13257, 6: 73372; channel numbers 0 to 21
+   length of an event: 1.00 to 1.00 s, median 1.00 s; one second long: 99.2 %
+  [ok]     annotation lines read: 113353, not readable: 0
+  [ok]     label codes outside 1 to 6: none
+  [ok]     events are one second long in 99.2 % of the rows (the reader assigns an event to the second that holds its midpoint; a longer event to every second it covers)
+   events per class (rows of the .rec files), against the published table:
+       class      train  published     eval  published
+       SPSW         645        645      567        567
+       GPED       11254       6184     4677       1998
+       PLED        6184      11254     1998       4677
+       EYEM        1070       1170      329        329
+       ARTF       11053      11053     2204       2204
+       BCKG       53726      53726    19646      19646
+       all        83932      84032    29421      29421
+  [CHECK]  edf/train: events per class against the published table: the largest difference of a class is 82.0 % (all events: 83932 here, 84032 published); the table describes the first release, so a later version may differ: say in the Methods which version was read
+  [CHECK]  edf/eval: events per class against the published table: the largest difference of a class is 134.1 % (all events: 29421 here, 29421 published); the table describes the first release, so a later version may differ: say in the Methods which version was read
+
+3. Recordings (EDF headers; no samples are read)
+   sampling rate of the electrode channels (Hz): 250: 518 files; signals per file: 24: 20, 25: 14, 27: 122, 28: 47, 30: 2, 31: 102, 32: 24, 33: 187
+   length of a recording: 10 to 5564 s, median 1203 s; together 148.7 h; file type: EDF: 518; physical dimension of the electrode channels: uV: 9842
+  [ok]     headers that the plain reader could not read: 0
+  [ok]     recordings that lack an electrode of the 16-derivation montage: 0
+  [ok]     physical dimension of the electrode channels: uV
+  [ok]     recordings shorter than one 10-s window: 0 of 518 (they give no window)
+
+4. Windows the reader will cut (10 s at 200 Hz, centred on an annotated second, no overlap within a recording)
+   classes of the release, before they are mapped (SPSW stays, GPED becomes GPD, PLED becomes LPD; EYEM, ARTF and BCKG become Other):
+       class   recordings  patients   that hold at least one annotated second of it
+       SPSW           36        36
+       GPED           79        52
+       PLED           81        49
+       EYEM           81        75
+       ARTF          210       176
+       BCKG          300       275
+   rule 'centre'  <- the setting of this run: 1329 windows from 510 recordings of 364 patients
+       class     windows  train   eval  recordings  patients
+       SPSW          38     26     12         27        27
+       GPD          252    161     91         74        50
+       LPD          239    144     95         78        46
+       Other        800    600    200        355       307
+       windows named Other, by what their central second holds: BCKG only: 449, ARTF: 217, EYEM: 134
+       annotated seconds left out, closer than a window: Other: 3651, GPD: 1351, LPD: 1080, SPSW: 69
+       annotated seconds left out, window past the recording: Other: 900, LPD: 196, GPD: 93, SPSW: 11
+       annotated seconds left out, two patterns: two patterns: 3, LPD: 2
+   rule 'window': 1326 windows from 510 recordings of 364 patients
+       class     windows  train   eval  recordings  patients
+       SPSW          49     35     14         35        35
+       GPD          259    169     90         77        50
+       LPD          241    146     95         78        46
+       Other        777    579    198        341       297
+       windows named Other, by what their central second holds: BCKG only: 443, ARTF: 201, EYEM: 133
+       annotated seconds left out, closer than a window: Other: 3639, GPD: 1351, LPD: 1074, SPSW: 68
+       annotated seconds left out, window past the recording: Other: 899, LPD: 192, GPD: 93, SPSW: 11
+       annotated seconds left out, two patterns: LPD: 13, two patterns: 3, GPD: 1, SPSW: 1, Other: 1
+       annotated seconds left out, pattern at the rim: Other: 13
+   rule 'pattern': 1322 windows from 510 recordings of 364 patients
+       class     windows  train   eval  recordings  patients
+       SPSW          48     34     14         35        35
+       GPD          255    165     90         77        50
+       LPD          241    146     95         78        46
+       Other        778    580    198        342       298
+       windows named Other, by what their central second holds: BCKG only: 443, ARTF: 202, EYEM: 133
+       annotated seconds left out, closer than a window: Other: 3537, GPD: 1347, LPD: 1071, SPSW: 58
+       annotated seconds left out, window past the recording: Other: 891, LPD: 192, GPD: 93, SPSW: 11
+       annotated seconds left out, pattern in the window: Other: 145
+       annotated seconds left out, two patterns: LPD: 13, two patterns: 3, GPD: 1, SPSW: 1
+   annotated seconds per class of the release (channels merged): SPSW: 118, GPED: 1699, PLED: 1520, EYEM: 360, ARTF: 1792, BCKG: 4062
+  [ok]     windows per class of hospital 2: SPSW 38, GPD 252, LPD 239, Other 800
+  [CHECK]  windows labelled Other that hold an annotated pattern away from their centre: 20 of 800 (2.5 %); the rules 'window' and 'pattern' do not give such windows (tables above). Decide before the cache of stream B is built: --tuev-label of scripts/prepare_clinic_data.py and scripts/run_everything.py, TUEV_LABEL for the batch job
+  [ok]     pattern windows: 529 from 3337 annotated pattern seconds (windows may not overlap, so at most one in 10 consecutive seconds)
+   SPSW windows under each rule: 'centre': 38, 'window': 49, 'pattern': 48   (annotated SPSW seconds: 118)
+
+5. What stream B needs from hospital 2 (cohorts drawn by patient exactly as the campaign draws them), under each rule
+   a chunk has 80 windows of its class, at most 8 from one patient; the stream appends 14 chunks from hospital 2. 'chunks' below: how many the pool fills before a patient has to be drawn a second time
+   rule 'centre'  <- the setting of this run:
+       cohort    patients  windows     SPSW     GPD     LPD   Other
+       develop.        37      131        2      24      25      80
+       pool           254      940       31     152     174     583
+       test            73      258        5      76      40     137
+       SPSW      20 patients in the pool,     31 windows usable -> 0 chunks
+       GPD       34 patients in the pool,    139 windows usable -> 1 chunks
+       LPD       33 patients in the pool,    160 windows usable -> 2 chunks
+       Other    214 patients in the pool,    566 windows usable -> 7 chunks
+  [CHECK]  classes whose pool cannot fill one chunk without drawing a patient twice: SPSW: the stream then repeats windows inside the chunk (reported as chunks with repeated windows when the cache is built). Options to weigh before training: another rule (tables above), or shorter chunks for hospital 2; either is stated in the Methods
+  [CHECK]  test windows of hospital 2 per class: SPSW 5, GPD 76, LPD 40, Other 137: a class with fewer than 20 test windows gives a recall with a wide interval
+   rule 'window':
+       cohort    patients  windows     SPSW     GPD     LPD   Other
+       develop.        36      138        7      22      25      84
+       pool           255      923       35     153     174     561
+       test            73      265        7      84      42     132
+       SPSW      26 patients in the pool,     35 windows usable -> 0 chunks
+       GPD       35 patients in the pool,    140 windows usable -> 1 chunks
+       LPD       33 patients in the pool,    160 windows usable -> 2 chunks
+       Other    207 patients in the pool,    545 windows usable -> 6 chunks
+   rule 'pattern':
+       cohort    patients  windows     SPSW     GPD     LPD   Other
+       develop.        36      138        7      21      25      85
+       pool           255      920       35     150     174     561
+       test            73      264        6      84      42     132
+       SPSW      26 patients in the pool,     35 windows usable -> 0 chunks
+       GPD       35 patients in the pool,    137 windows usable -> 1 chunks
+       LPD       33 patients in the pool,    160 windows usable -> 2 chunks
+       Other    207 patients in the pool,    545 windows usable -> 6 chunks
+
+6a. 12 recordings read with every EDF reader that is installed
+  [ok]     plain reader against pyedflib on 12 recordings: largest difference 0.00e+00 microvolts; refused by pyedflib: 0 (those are read by the next reader in line)
+
+6. The reader itself on every recording (22 processes)
+   518 recordings in 370 patient folders; 1329 windows from 510 recordings of 364 patients
+   read by: pyedflib: 518; could not be read: 0; without a .rec: 0; without events: 0
+       class     windows  patients     (planned in section 4)
+       SPSW          38        27     38
+       GPD          252        50     252
+       LPD          239        46     239
+       Other        800       307     800
+  [ok]     recordings the reader could not read: 0 of 518
+  [ok]     windows read against windows planned from the headers: SPSW 38/38, GPD 252/252, LPD 239/239, Other 800/800
+  [ok]     spread of the windows (1.4826 x median absolute deviation, per recording): median 7.1 microvolts, 5th to 95th percentile 3.7 to 18.4; give --cache to compare with hospital 1
+
+==== 17 ok, 5 to look at, 0 that stop the run; 23 s; report in /scratch/PROJECT/USER/rewire_work/cache/tuev_dryrun.txt
+  [CHECK] edf/train: events per class against the published table: the largest difference of a class is 82.0 % (all events: 83932 here, 84032 published); the table describes the first release, so a later versio
+  [CHECK] edf/eval: events per class against the published table: the largest difference of a class is 134.1 % (all events: 29421 here, 29421 published); the table describes the first release, so a later versio
+  [CHECK] windows labelled Other that hold an annotated pattern away from their centre: 20 of 800 (2.5 %); the rules 'window' and 'pattern' do not give such windows (tables above). Decide before the cache of st
+  [CHECK] classes whose pool cannot fill one chunk without drawing a patient twice: SPSW: the stream then repeats windows inside the chunk (reported as chunks with repeated windows when the cache is built). Opt
+  [CHECK] test windows of hospital 2 per class: SPSW 5, GPD 76, LPD 40, Other 137: a class with fewer than 20 test windows gives a recall with a wide interval

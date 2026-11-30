@@ -1,0 +1,240 @@
+{
+ "streams": [
+  "A",
+  "C"
+ ],
+ "old": {
+  "gpu": null,
+  "cards": null,
+  "versions": {
+   "python": "3.12.13",
+   "torch": "2.12.1+cu130",
+   "numpy": "2.5.0"
+  }
+ },
+ "new": {
+  "gpu": "NVIDIA H100",
+  "cards": 4,
+  "versions": {
+   "python": "3.12.13",
+   "torch": "2.12.1+cu130",
+   "numpy": "2.5.0"
+  }
+ },
+ "encoder_old": {
+  "selected": {
+   "encoder": "delta",
+   "theta": 2.0,
+   "T": 200
+  },
+  "best_three": [
+   {
+    "encoder": "delta",
+    "theta": 2.0,
+    "T": 200,
+    "score": 58.64
+   },
+   {
+    "encoder": "delta",
+    "theta": 2.0,
+    "T": 50,
+    "score": 57.42
+   },
+   {
+    "encoder": "delta",
+    "theta": 2.0,
+    "T": 100,
+    "score": 56.93
+   }
+  ]
+ },
+ "encoder_new": {
+  "selected": {
+   "encoder": "delta",
+   "theta": 2.0,
+   "T": 100
+  },
+  "best_three": [
+   {
+    "encoder": "delta",
+    "theta": 2.0,
+    "T": 100,
+    "score": 58.14
+   },
+   {
+    "encoder": "delta",
+    "theta": 2.0,
+    "T": 50,
+    "score": 58.09
+   },
+   {
+    "encoder": "delta",
+    "theta": 2.0,
+    "T": 200,
+    "score": 57.77
+   }
+  ]
+ },
+ "per_stream": {
+  "A": {
+   "learners": 19,
+   "seeds": [
+    5
+   ],
+   "largest_change": 2.8196220779791474,
+   "mean_abs_change": 0.6852817332225019,
+   "unchanged_to_0_05": 0,
+   "kendall_tau": 0.9064327485380117,
+   "top_old": "joint",
+   "top_new": "joint",
+   "best_ranked_old": [
+    "rewire_vote_gated",
+    "rewire_vote",
+    "rewire_gated"
+   ],
+   "best_ranked_new": [
+    "rewire_vote",
+    "rewire_vote_gated",
+    "rewire"
+   ]
+  },
+  "C": {
+   "learners": 19,
+   "seeds": [
+    5
+   ],
+   "largest_change": 1.5955558959394693,
+   "mean_abs_change": 0.27454268373548985,
+   "unchanged_to_0_05": 9,
+   "kendall_tau": 0.9415204678362573,
+   "top_old": "ctrl_slda_input",
+   "top_new": "ctrl_slda_input",
+   "best_ranked_old": [
+    "ctrl_slda_input",
+    "rewire_vote",
+    "rewire"
+   ],
+   "best_ranked_new": [
+    "ctrl_slda_input",
+    "rewire_vote",
+    "rewire"
+   ]
+  }
+ },
+ "settings": {
+  "results_in_both": 706,
+  "same_schedule_and_withheld_class": 706,
+  "settings_that_differ": {
+   "T": {
+    "results": 593,
+    "earlier": 200,
+    "this_study": 100
+   },
+   "enc_T": {
+    "results": 593,
+    "earlier": 200,
+    "this_study": 100
+   }
+  }
+ },
+ "in_words": {
+  "streams_old": [
+   "A",
+   "C"
+  ],
+  "streams_new": [
+   "A",
+   "B",
+   "C"
+  ],
+  "hypotheses": {
+   "H1": {
+    "old": "fail",
+    "old_observed": "$\\tau=0.83$ on stream A and stream C",
+    "new": "fail",
+    "new_observed": "$\\tau=0.78$"
+   },
+   "H2": {
+    "old": "open",
+    "old_observed": "1 of 2 streams so far",
+    "new": "pass",
+    "new_observed": "2 of 3 streams"
+   },
+   "H3": {
+    "old": "open",
+    "old_observed": "$+1.3$ points, 0.29\\x (stream A)",
+    "new": "pass",
+    "new_observed": "$+1.8$ points, 0.39\\x; $+6.5$ points, 0.44\\x"
+   },
+   "H4": {
+    "old": "fail",
+    "old_observed": "0.49 (cosine), 0.77 (Mahalanobis); other hospital: no records",
+    "new": "fail",
+    "new_observed": "0.56 (cosine), 0.88 (Mahalanobis); 100\\%"
+   },
+   "H5": {
+    "old": "pass",
+    "old_observed": "28.1\\% against 22.7\\%",
+    "new": "pass",
+    "new_observed": "29.9\\% against 25.3\\%"
+   },
+   "H6": {
+    "old": "pass",
+    "old_observed": "$+2.5$ against $+0.4$ and $+1.5$ points",
+    "new": "fail",
+    "new_observed": "$+0.7$ against $-0.2$ and $+0.9$ points"
+   }
+  },
+  "same_wording": true,
+  "statements": {
+   "of_this_study": 36,
+   "hold_in_this_study": 36,
+   "can_be_checked_in_the_earlier_run": 27,
+   "hold_in_both": 23,
+   "hold_only_in_this_study": [
+    "pooled over the stream-seed pairs REWIRE exceeds every gradient-trained learner at P < 0.05 after Holm correction",
+    "the smallest of these paired differences is the one to the best gradient baseline of stream A, whose confidence interval the text gives",
+    "admitting windows with fewer than ten votes changes no family of learners by more than three points and does not lower the write-only learners",
+    "without boundaries the write-only learners change by less than half a point, and the analytic and rehearsal learners lose most"
+   ],
+   "hold_only_in_the_earlier_run": []
+  },
+  "paired_old": {
+   "pairs": 10,
+   "gradient_trained": 8,
+   "smallest": 3.12,
+   "largest": 10.49,
+   "below_0_05": 6,
+   "not_below_0_05": [
+    "derpp",
+    "replay_iso"
+   ],
+   "largest_p": 0.0957
+  },
+  "paired_new": {
+   "pairs": 15,
+   "gradient_trained": 8,
+   "smallest": 4.61,
+   "largest": 11.52,
+   "below_0_05": 8,
+   "not_below_0_05": [],
+   "largest_p": 0.007
+  },
+  "write_only_row_old": {
+   "disagree": 2.05,
+   "novelty": 5.31,
+   "prevalence": 0.97,
+   "leakage": -5.75,
+   "boundary": -1.32
+  },
+  "write_only_row_new": {
+   "disagree": 0.11,
+   "novelty": 4.61,
+   "prevalence": 1.62,
+   "leakage": -5.25,
+   "boundary": 0.04
+  },
+  "tau_old": 0.83,
+  "tau_new": 0.78
+ }
+}

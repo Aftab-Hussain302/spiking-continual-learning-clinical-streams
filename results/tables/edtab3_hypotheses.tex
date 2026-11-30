@@ -1,0 +1,14 @@
+% WRITTEN BY A SCRIPT (paperkit.table_hypotheses); do not edit by hand.
+\tabfont
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\raggedright\arraybackslash}p{0.25\textwidth}l}
+\toprule
+ & Hypothesis & Pass criterion, as written before the campaign & Observed & Outcome \\
+\midrule
+H1 & Benchmark rankings do not transfer & Kendall's $\tau<0.5$ between benchmark and clinical rankings & $\tau=0.78$ & fail \\
+H2 & Retention is free in new patients & REWIRE's retention at re-admission at least the best gradient baseline's on two of three streams & 2 of 3 streams & pass \\
+H3 & Accuracy at lower energy & within 2 points of the best gradient baseline at $\leq50\%$ of the cheapest one's lifetime energy, on both EEG streams & $+1.8$ points, 0.39\x; $+6.5$ points, 0.44\x & pass \\
+H4 & Returns are recognized and changes are written & stream recognition AUROC $\geq0.90$ within one hospital; $\geq80\%$ of first returns from the other hospital written & 0.56 (cosine), 0.88 (Mahalanobis); 100\% & fail \\
+H5 & No prior, no bias & under natural prevalence, worst-class sensitivity of the count-free readout above that of the ridge readout & 29.9\% against 25.3\% & pass \\
+H6 & Votes beat gradients under disagreement & low-agreement windows lower REWIRE's balanced accuracy less than they lower that of EWC and HLOP & $+0.7$ against $-0.2$ and $+0.9$ points & fail \\
+\bottomrule
+\end{tabular*}

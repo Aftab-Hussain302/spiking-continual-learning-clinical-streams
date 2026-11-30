@@ -1,0 +1,69 @@
+{
+ "recordings": 518,
+ "patients": 370,
+ "windows": 1329,
+ "recordings_failed": 0,
+ "recordings_without_rec": 0,
+ "recordings_without_events": 0,
+ "failures": [],
+ "label_rule": "centre",
+ "recordings_by_partition": {
+  "eval": 159,
+  "train": 359
+ },
+ "patients_by_partition": {
+  "eval": 80,
+  "train": 290
+ },
+ "recordings_with_windows": 510,
+ "patients_with_windows": 364,
+ "events": 113353,
+ "unreadable_lines": 0,
+ "annotated_seconds": {
+  "bckg": 4062,
+  "artf": 1792,
+  "eyem": 360,
+  "gped": 1699,
+  "pled": 1520,
+  "spsw": 118
+ },
+ "seconds_left_out": {
+  "closer_than_a_window": {
+   "other": 3651,
+   "gpd": 1351,
+   "lpd": 1080,
+   "spsw": 69
+  },
+  "window_past_the_recording": {
+   "other": 900,
+   "gpd": 93,
+   "lpd": 196,
+   "spsw": 11
+  },
+  "two_patterns": {
+   "two patterns": 3,
+   "lpd": 2
+  }
+ },
+ "readers": {
+  "pyedflib": 518
+ },
+ "sampling_rates": {
+  "250": 518
+ },
+ "dimensions": {
+  "uV": 518
+ },
+ "windows_by_class": {
+  "other": 800,
+  "gpd": 252,
+  "lpd": 239,
+  "spsw": 38
+ },
+ "window_spread_uv": {
+  "median": 7.055380582809448,
+  "low": 3.6583885073661806,
+  "high": 18.36655826568603
+ },
+ "refused_by_a_reader": []
+}

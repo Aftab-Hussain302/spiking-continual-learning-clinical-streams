@@ -1,0 +1,92 @@
+{
+ "windows": 50472,
+ "patients": 2313,
+ "windows_without_majority": 2431,
+ "per_class": {
+  "seizure": {
+   "windows": 11465,
+   "patients": 991,
+   "windows_10_votes": 379,
+   "by_site": {
+    "1": 11465
+   }
+  },
+  "lpd": {
+   "windows": 7650,
+   "patients": 293,
+   "windows_10_votes": 3384,
+   "by_site": {
+    "1": 7411,
+    "2": 239
+   }
+  },
+  "gpd": {
+   "windows": 6507,
+   "patients": 275,
+   "windows_10_votes": 3371,
+   "by_site": {
+    "1": 6255,
+    "2": 252
+   }
+  },
+  "lrda": {
+   "windows": 4455,
+   "patients": 316,
+   "windows_10_votes": 1617,
+   "by_site": {
+    "1": 4455
+   }
+  },
+  "grda": {
+   "windows": 7436,
+   "patients": 718,
+   "windows_10_votes": 2049,
+   "by_site": {
+    "1": 7436
+   }
+  },
+  "other": {
+   "windows": 12921,
+   "patients": 1419,
+   "windows_10_votes": 5898,
+   "by_site": {
+    "1": 12121,
+    "2": 800
+   }
+  },
+  "spsw": {
+   "windows": 38,
+   "patients": 27,
+   "windows_10_votes": 0,
+   "by_site": {
+    "2": 38
+   }
+  }
+ },
+ "by_site": {
+  "1": 49143,
+  "2": 1329
+ },
+ "patients_by_site": {
+  "1": 1949,
+  "2": 364
+ },
+ "votes": {
+  "1-2": 15.4,
+  "3-4": 47.1,
+  "5-7": 4.4,
+  "8-9": 0.0,
+  "10-14": 16.1,
+  "15-19": 15.9,
+  "20-28": 1.1
+ },
+ "classes": [
+  "seizure",
+  "lpd",
+  "gpd",
+  "lrda",
+  "grda",
+  "other",
+  "spsw"
+ ]
+}

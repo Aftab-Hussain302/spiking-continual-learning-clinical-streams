@@ -1,0 +1,321 @@
+[
+ {
+  "launch": "2026-11-29 00:31",
+  "host": "n3021-028",
+  "gpu": "NVIDIA H100",
+  "driver": "595.71.05",
+  "memory_mib": 95830.0,
+  "cards": 4,
+  "profile": "h100",
+  "streams": [
+   "A",
+   "B",
+   "C"
+  ],
+  "stages": [
+   "main"
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "units_planned": 150,
+  "units_finished_before": 0,
+  "versions": {
+   "python": "3.12.13",
+   "torch": "2.12.1+cu130",
+   "numpy": "2.5.0"
+  },
+  "batch_job": "231993",
+  "partition": "zen4_0768_h100x4",
+  "fast": false,
+  "mps": false,
+  "smoke": false,
+  "ended": "2026-11-29 00:46",
+  "elapsed_min": 15.3,
+  "units_finished": 150,
+  "units_failed": 0,
+  "stopped_by_time_limit": false,
+  "packing": {
+   "cards": 4,
+   "utilisation_reported": true,
+   "max_workers_seen": 16,
+   "max_workers_seen_on_one_card": 4,
+   "peak_mem_mib": 26593.0,
+   "worker_mib": 10226,
+   "samples": 716,
+   "mean_util": 86.8,
+   "share_at_target": 85.6,
+   "share_above_90": 85.6,
+   "share_below_50": 13.2,
+   "per_card": {
+    "0": {
+     "utilisation_reported": true,
+     "max_workers_seen": 4,
+     "peak_mem_mib": 22883.0,
+     "worker_mib": 6796,
+     "samples": 179,
+     "mean_util": 86.7,
+     "share_at_target": 84.9,
+     "share_above_90": 84.9,
+     "share_below_50": 13.4,
+     "seconds_to_target": 11
+    },
+    "1": {
+     "utilisation_reported": true,
+     "max_workers_seen": 4,
+     "peak_mem_mib": 20585.0,
+     "worker_mib": 9348,
+     "samples": 179,
+     "mean_util": 86.5,
+     "share_at_target": 85.5,
+     "share_above_90": 85.5,
+     "share_below_50": 12.8,
+     "seconds_to_target": 11
+    },
+    "2": {
+     "utilisation_reported": true,
+     "max_workers_seen": 4,
+     "peak_mem_mib": 23563.0,
+     "worker_mib": 10226,
+     "samples": 179,
+     "mean_util": 81.6,
+     "share_at_target": 81.6,
+     "share_above_90": 81.6,
+     "share_below_50": 17.9,
+     "seconds_to_target": 11
+    },
+    "3": {
+     "utilisation_reported": true,
+     "max_workers_seen": 4,
+     "peak_mem_mib": 26593.0,
+     "worker_mib": 6796,
+     "samples": 179,
+     "mean_util": 92.5,
+     "share_at_target": 90.5,
+     "share_above_90": 90.5,
+     "share_below_50": 8.9,
+     "seconds_to_target": 11
+    }
+   }
+  }
+ },
+ {
+  "launch": "2026-11-29 00:47",
+  "host": "n3021-028",
+  "gpu": "NVIDIA H100",
+  "driver": "595.71.05",
+  "memory_mib": 95830.0,
+  "cards": 4,
+  "profile": "h100",
+  "streams": [
+   "A",
+   "B",
+   "C"
+  ],
+  "stages": [
+   "main",
+   "ops",
+   "offline",
+   "gate"
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "units_planned": 178,
+  "units_finished_before": 150,
+  "versions": {
+   "python": "3.12.13",
+   "torch": "2.12.1+cu130",
+   "numpy": "2.5.0"
+  },
+  "batch_job": "231993",
+  "partition": "zen4_0768_h100x4",
+  "fast": false,
+  "mps": false,
+  "smoke": false,
+  "ended": "2026-11-29 00:49",
+  "elapsed_min": 1.7,
+  "units_finished": 178,
+  "units_failed": 0,
+  "stopped_by_time_limit": false,
+  "packing": {
+   "cards": 4,
+   "utilisation_reported": true,
+   "max_workers_seen": 12,
+   "max_workers_seen_on_one_card": 3,
+   "peak_mem_mib": 16517.0,
+   "worker_mib": 6614,
+   "samples": 72,
+   "mean_util": 64.9,
+   "share_at_target": 55.6,
+   "share_above_90": 55.6,
+   "share_below_50": 30.5,
+   "per_card": {
+    "0": {
+     "utilisation_reported": true,
+     "max_workers_seen": 3,
+     "peak_mem_mib": 14241.0,
+     "worker_mib": 6384,
+     "samples": 18,
+     "mean_util": 70.0,
+     "share_at_target": 66.7,
+     "share_above_90": 66.7,
+     "share_below_50": 27.8,
+     "seconds_to_target": 11
+    },
+    "1": {
+     "utilisation_reported": true,
+     "max_workers_seen": 3,
+     "peak_mem_mib": 16457.0,
+     "worker_mib": 6614,
+     "samples": 18,
+     "mean_util": 56.9,
+     "share_at_target": 44.4,
+     "share_above_90": 44.4,
+     "share_below_50": 38.9,
+     "seconds_to_target": 16
+    },
+    "2": {
+     "utilisation_reported": true,
+     "max_workers_seen": 3,
+     "peak_mem_mib": 14969.0,
+     "worker_mib": 6614,
+     "samples": 18,
+     "mean_util": 62.2,
+     "share_at_target": 55.6,
+     "share_above_90": 55.6,
+     "share_below_50": 33.3,
+     "seconds_to_target": 11
+    },
+    "3": {
+     "utilisation_reported": true,
+     "max_workers_seen": 3,
+     "peak_mem_mib": 16517.0,
+     "worker_mib": 6384,
+     "samples": 18,
+     "mean_util": 70.6,
+     "share_at_target": 55.6,
+     "share_above_90": 55.6,
+     "share_below_50": 22.2,
+     "seconds_to_target": 16
+    }
+   }
+  }
+ },
+ {
+  "launch": "2026-11-29 00:49",
+  "host": "n3021-028",
+  "gpu": "NVIDIA H100",
+  "driver": "595.71.05",
+  "memory_mib": 95830.0,
+  "cards": 4,
+  "profile": "h100",
+  "streams": [
+   "A",
+   "B",
+   "C"
+  ],
+  "stages": [
+   "main",
+   "ops",
+   "offline",
+   "gate",
+   "ablations"
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "units_planned": 498,
+  "units_finished_before": 178,
+  "versions": {
+   "python": "3.12.13",
+   "torch": "2.12.1+cu130",
+   "numpy": "2.5.0"
+  },
+  "batch_job": "231993",
+  "partition": "zen4_0768_h100x4",
+  "fast": false,
+  "mps": false,
+  "smoke": false,
+  "ended": "2026-11-29 01:15",
+  "elapsed_min": 25.7,
+  "units_finished": 498,
+  "units_failed": 0,
+  "stopped_by_time_limit": false,
+  "packing": {
+   "cards": 4,
+   "utilisation_reported": true,
+   "max_workers_seen": 23,
+   "max_workers_seen_on_one_card": 7,
+   "peak_mem_mib": 34379.0,
+   "worker_mib": 3450,
+   "samples": 1128,
+   "mean_util": 96.1,
+   "share_at_target": 95.5,
+   "share_above_90": 95.5,
+   "share_below_50": 4.0,
+   "per_card": {
+    "0": {
+     "utilisation_reported": true,
+     "max_workers_seen": 6,
+     "peak_mem_mib": 34379.0,
+     "worker_mib": 3436,
+     "samples": 282,
+     "mean_util": 97.7,
+     "share_at_target": 97.5,
+     "share_above_90": 97.5,
+     "share_below_50": 2.5,
+     "seconds_to_target": 12
+    },
+    "1": {
+     "utilisation_reported": true,
+     "max_workers_seen": 5,
+     "peak_mem_mib": 23689.0,
+     "worker_mib": 3302,
+     "samples": 282,
+     "mean_util": 94.7,
+     "share_at_target": 94.3,
+     "share_above_90": 94.3,
+     "share_below_50": 5.7,
+     "seconds_to_target": 12
+    },
+    "2": {
+     "utilisation_reported": true,
+     "max_workers_seen": 5,
+     "peak_mem_mib": 26311.0,
+     "worker_mib": 3450,
+     "samples": 282,
+     "mean_util": 94.6,
+     "share_at_target": 93.6,
+     "share_above_90": 93.6,
+     "share_below_50": 5.3,
+     "seconds_to_target": 12
+    },
+    "3": {
+     "utilisation_reported": true,
+     "max_workers_seen": 7,
+     "peak_mem_mib": 30097.0,
+     "worker_mib": 3438,
+     "samples": 282,
+     "mean_util": 97.3,
+     "share_at_target": 96.5,
+     "share_above_90": 96.5,
+     "share_below_50": 2.5,
+     "seconds_to_target": 12
+    }
+   }
+  }
+ }
+]

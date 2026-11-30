@@ -1,0 +1,54 @@
+{
+ "windows": 1329,
+ "patients": 364,
+ "windows_without_majority": 0,
+ "per_class": {
+  "lpd": {
+   "windows": 239,
+   "patients": 46,
+   "windows_10_votes": 0,
+   "by_site": {
+    "2": 239
+   }
+  },
+  "gpd": {
+   "windows": 252,
+   "patients": 50,
+   "windows_10_votes": 0,
+   "by_site": {
+    "2": 252
+   }
+  },
+  "other": {
+   "windows": 800,
+   "patients": 307,
+   "windows_10_votes": 0,
+   "by_site": {
+    "2": 800
+   }
+  },
+  "spsw": {
+   "windows": 38,
+   "patients": 27,
+   "windows_10_votes": 0,
+   "by_site": {
+    "2": 38
+   }
+  }
+ },
+ "by_site": {
+  "2": 1329
+ },
+ "patients_by_site": {
+  "2": 364
+ },
+ "votes": {
+  "1-2": 100.0,
+  "3-4": 0.0,
+  "5-7": 0.0,
+  "8-9": 0.0,
+  "10-14": 0.0,
+  "15-19": 0.0,
+  "20-28": 0.0
+ }
+}

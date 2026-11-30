@@ -1,0 +1,6 @@
+ESTIMATE 00:32: 1 of 150 units finished after 0.01 h; about 1.1 h left (until about Sun 01:36, machine time), 0.8 units side by side on average
+ESTIMATE 00:32: 3 of 150 units finished after 0.01 h; about 0.5 h left (until about Sun 01:02, machine time), 2.3 units side by side on average
+ESTIMATE 00:33: 10 of 150 units finished after 0.03 h; about 0.4 h left (until about Sun 00:58, machine time), 5.4 units side by side on average
+ESTIMATE 00:48: 153 of 178 units finished after 0.01 h; about 0.1 h left (until about Sun 00:52, machine time), 2.5 units side by side on average
+ESTIMATE 00:50: 186 of 498 units finished after 0.01 h; about 0.3 h left (until about Sun 01:10, machine time), 6.2 units side by side on average
+ESTIMATE 01:10: 436 of 498 units finished after 0.34 h; about 0.1 h left (until about Sun 01:14, machine time), 18.8 units side by side on average

@@ -1,0 +1,885 @@
+{
+ "0": {
+  "chunks": 28,
+  "admissions": 4,
+  "returns": 24,
+  "sites": [
+   1
+  ],
+  "chunks_by_site": {
+   "1": 28
+  },
+  "samples_min": 80,
+  "samples_max": 120,
+  "patients_min": 13,
+  "reused": 0,
+  "reused_by_site_and_class": {},
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "SZ"
+  ],
+  "test": {
+   "1": 8733
+  },
+  "test_by_class": {
+   "1": {
+    "SZ": 2179,
+    "LPD": 1017,
+    "GPD": 818,
+    "LRDA": 596,
+    "GRDA": 1639,
+    "Other": 2484
+   }
+  },
+  "schedule": [
+   [
+    "LRDA+GPD",
+    "intro",
+    1
+   ],
+   [
+    "LPD",
+    "intro",
+    1
+   ],
+   [
+    "Other",
+    "intro",
+    1
+   ],
+   [
+    "GRDA",
+    "intro",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ]
+  ]
+ },
+ "1": {
+  "chunks": 28,
+  "admissions": 4,
+  "returns": 24,
+  "sites": [
+   1
+  ],
+  "chunks_by_site": {
+   "1": 28
+  },
+  "samples_min": 80,
+  "samples_max": 120,
+  "patients_min": 12,
+  "reused": 0,
+  "reused_by_site_and_class": {},
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "LPD"
+  ],
+  "test": {
+   "1": 8733
+  },
+  "test_by_class": {
+   "1": {
+    "SZ": 2179,
+    "LPD": 1017,
+    "GPD": 818,
+    "LRDA": 596,
+    "GRDA": 1639,
+    "Other": 2484
+   }
+  },
+  "schedule": [
+   [
+    "GRDA+SZ",
+    "intro",
+    1
+   ],
+   [
+    "LRDA",
+    "intro",
+    1
+   ],
+   [
+    "Other",
+    "intro",
+    1
+   ],
+   [
+    "GPD",
+    "intro",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ]
+  ]
+ },
+ "2": {
+  "chunks": 28,
+  "admissions": 4,
+  "returns": 24,
+  "sites": [
+   1
+  ],
+  "chunks_by_site": {
+   "1": 28
+  },
+  "samples_min": 80,
+  "samples_max": 120,
+  "patients_min": 11,
+  "reused": 0,
+  "reused_by_site_and_class": {},
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "GPD"
+  ],
+  "test": {
+   "1": 8733
+  },
+  "test_by_class": {
+   "1": {
+    "SZ": 2179,
+    "LPD": 1017,
+    "GPD": 818,
+    "LRDA": 596,
+    "GRDA": 1639,
+    "Other": 2484
+   }
+  },
+  "schedule": [
+   [
+    "Other+SZ",
+    "intro",
+    1
+   ],
+   [
+    "LRDA",
+    "intro",
+    1
+   ],
+   [
+    "GRDA",
+    "intro",
+    1
+   ],
+   [
+    "LPD",
+    "intro",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ]
+  ]
+ },
+ "3": {
+  "chunks": 28,
+  "admissions": 4,
+  "returns": 24,
+  "sites": [
+   1
+  ],
+  "chunks_by_site": {
+   "1": 28
+  },
+  "samples_min": 80,
+  "samples_max": 120,
+  "patients_min": 12,
+  "reused": 10,
+  "reused_by_site_and_class": {
+   "1": {
+    "GPD": 10
+   }
+  },
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "LRDA"
+  ],
+  "test": {
+   "1": 8733
+  },
+  "test_by_class": {
+   "1": {
+    "SZ": 2179,
+    "LPD": 1017,
+    "GPD": 818,
+    "LRDA": 596,
+    "GRDA": 1639,
+    "Other": 2484
+   }
+  },
+  "schedule": [
+   [
+    "LPD+GRDA",
+    "intro",
+    1
+   ],
+   [
+    "GPD",
+    "intro",
+    1
+   ],
+   [
+    "Other",
+    "intro",
+    1
+   ],
+   [
+    "SZ",
+    "intro",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "GRDA",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ]
+  ]
+ },
+ "4": {
+  "chunks": 28,
+  "admissions": 4,
+  "returns": 24,
+  "sites": [
+   1
+  ],
+  "chunks_by_site": {
+   "1": 28
+  },
+  "samples_min": 80,
+  "samples_max": 120,
+  "patients_min": 11,
+  "reused": 7,
+  "reused_by_site_and_class": {
+   "1": {
+    "LPD": 7
+   }
+  },
+  "chunks_with_repeated_windows": {},
+  "withheld": [
+   "GRDA"
+  ],
+  "test": {
+   "1": 8733
+  },
+  "test_by_class": {
+   "1": {
+    "SZ": 2179,
+    "LPD": 1017,
+    "GPD": 818,
+    "LRDA": 596,
+    "GRDA": 1639,
+    "Other": 2484
+   }
+  },
+  "schedule": [
+   [
+    "SZ+Other",
+    "intro",
+    1
+   ],
+   [
+    "LPD",
+    "intro",
+    1
+   ],
+   [
+    "LRDA",
+    "intro",
+    1
+   ],
+   [
+    "GPD",
+    "intro",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "SZ",
+    "recur",
+    1
+   ],
+   [
+    "LRDA",
+    "recur",
+    1
+   ],
+   [
+    "GPD",
+    "recur",
+    1
+   ],
+   [
+    "Other",
+    "recur",
+    1
+   ],
+   [
+    "LPD",
+    "recur",
+    1
+   ]
+  ]
+ }
+}

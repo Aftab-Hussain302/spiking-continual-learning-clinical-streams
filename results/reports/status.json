@@ -1,0 +1,90 @@
+{
+ "finished": 498,
+ "total": 498,
+ "running": [],
+ "queued": 0,
+ "failed": [],
+ "gpu_util": 0.0,
+ "workers": 0,
+ "elapsed_min": 25.7,
+ "eta_hours": 0.0,
+ "stopped_by_time_limit": false,
+ "profile": "h100",
+ "packing": {
+  "cards": 4,
+  "utilisation_reported": true,
+  "max_workers_seen": 23,
+  "max_workers_seen_on_one_card": 7,
+  "peak_mem_mib": 34379.0,
+  "worker_mib": 3450,
+  "samples": 1128,
+  "mean_util": 96.1,
+  "share_at_target": 95.5,
+  "share_above_90": 95.5,
+  "share_below_50": 4.0,
+  "per_card": {
+   "0": {
+    "utilisation_reported": true,
+    "max_workers_seen": 6,
+    "peak_mem_mib": 34379.0,
+    "worker_mib": 3436,
+    "samples": 282,
+    "mean_util": 97.7,
+    "share_at_target": 97.5,
+    "share_above_90": 97.5,
+    "share_below_50": 2.5,
+    "seconds_to_target": 12
+   },
+   "1": {
+    "utilisation_reported": true,
+    "max_workers_seen": 5,
+    "peak_mem_mib": 23689.0,
+    "worker_mib": 3302,
+    "samples": 282,
+    "mean_util": 94.7,
+    "share_at_target": 94.3,
+    "share_above_90": 94.3,
+    "share_below_50": 5.7,
+    "seconds_to_target": 12
+   },
+   "2": {
+    "utilisation_reported": true,
+    "max_workers_seen": 5,
+    "peak_mem_mib": 26311.0,
+    "worker_mib": 3450,
+    "samples": 282,
+    "mean_util": 94.6,
+    "share_at_target": 93.6,
+    "share_above_90": 93.6,
+    "share_below_50": 5.3,
+    "seconds_to_target": 12
+   },
+   "3": {
+    "utilisation_reported": true,
+    "max_workers_seen": 7,
+    "peak_mem_mib": 30097.0,
+    "worker_mib": 3438,
+    "samples": 282,
+    "mean_util": 97.3,
+    "share_at_target": 96.5,
+    "share_above_90": 96.5,
+    "share_below_50": 2.5,
+    "seconds_to_target": 12
+   }
+  }
+ },
+ "updated": "01:15:14",
+ "cards": 4,
+ "gpu_util_by_card": [
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "workers_by_card": [
+  0,
+  0,
+  0,
+  0
+ ]
+}

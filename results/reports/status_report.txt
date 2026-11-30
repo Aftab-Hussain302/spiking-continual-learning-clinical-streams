@@ -1,0 +1,152 @@
+run folder /scratch/PROJECT/USER/rewire_work/runs/clinic_final   (2026-11-29 01:16; clinical extension of 2026-11-28 complete package (h))
+units: 498 of 498 finished, 0 running, 0 queued, 0 failed; elapsed 25.7 min (launcher's last note at 01:15:14)
+
+launches of this run folder (machines.json):
+  2026-11-29 00:31: host n3021-028, 4 x NVIDIA H100, driver 595.71.05, 94 GB; streams A, B, C; python 3.12.13, torch 2.12.1+cu130, numpy 2.5.0; batch job 231993; 150 units finished, 15.3 min
+  2026-11-29 00:47: host n3021-028, 4 x NVIDIA H100, driver 595.71.05, 94 GB; streams A, B, C; python 3.12.13, torch 2.12.1+cu130, numpy 2.5.0; batch job 231993; 178 units finished, 1.7 min
+  2026-11-29 00:49: host n3021-028, 4 x NVIDIA H100, driver 595.71.05, 94 GB; streams A, B, C; python 3.12.13, torch 2.12.1+cu130, numpy 2.5.0; batch job 231993; 498 units finished, 25.7 min
+
+time per unit (median, longest) and largest GPU memory of a worker, by stream and kind of unit:
+  A  main     analytic      5 units       57 s        76 s       4.5 GB
+  A  main     derpp         5 units      2.3 min     2.4 min     4.6 GB
+  A  main     ewc           5 units       67 s        75 s       4.5 GB
+  A  main     hlop          5 units      1.6 min     1.8 min     4.5 GB
+  A  main     joint         5 units       65 s        71 s       4.5 GB
+  A  main     lwf           5 units       78 s        85 s       4.5 GB
+  A  main     naive         5 units       64 s        68 s       4.5 GB
+  A  main     replay        5 units       60 s        65 s       4.6 GB
+  A  main     replay_iso    5 units       58 s        69 s       4.6 GB
+  A  main     si            5 units       79 s        87 s       4.5 GB
+  A  offline  offline       5 units       28 s        31 s       3.2 GB
+  A  gate     analytic      6 units       18 s        27 s       4.0 GB
+  A  ablation analytic     40 units       28 s        67 s       4.3 GB
+  A  ablation derpp        40 units      2.7 min     3.3 min     4.4 GB
+  A  ablation ewc          40 units       68 s       1.8 min     4.4 GB
+  A  ablation hlop         40 units      1.9 min     2.4 min     4.4 GB
+  A  ablation lwf          40 units      1.5 min     2.0 min     4.4 GB
+  A  ablation naive        40 units       69 s       1.8 min     4.4 GB
+  A  ablation replay       40 units       69 s       1.8 min     4.4 GB
+  A  ablation si           40 units      1.5 min     2.1 min     4.4 GB
+  B  main     analytic      5 units      1.6 min     1.8 min     4.3 GB
+  B  main     derpp         5 units      3.4 min     3.5 min     4.5 GB
+  B  main     ewc           5 units      1.6 min     1.7 min     4.4 GB
+  B  main     hlop          5 units      2.3 min     2.4 min     4.4 GB
+  B  main     joint         5 units      1.5 min     1.7 min     4.4 GB
+  B  main     lwf           5 units      1.8 min     2.1 min     4.4 GB
+  B  main     naive         5 units       87 s       1.6 min     4.4 GB
+  B  main     replay        5 units       86 s        87 s       4.5 GB
+  B  main     replay_iso    5 units       86 s       1.6 min     4.5 GB
+  B  main     si            5 units      1.9 min     2.0 min     4.4 GB
+  B  ops      ops           5 units       34 s        36 s       2.5 GB
+  B  gate     analytic      6 units       23 s        27 s       4.2 GB
+  C  main     analytic      5 units      1.5 min     1.5 min     1.5 GB
+  C  main     derpp         5 units       55 s        62 s       1.3 GB
+  C  main     ewc           5 units       40 s        43 s       1.0 GB
+  C  main     hlop          5 units       32 s        39 s       0.9 GB
+  C  main     joint         5 units       33 s        38 s       1.3 GB
+  C  main     lwf           5 units       34 s        48 s       0.9 GB
+  C  main     naive         5 units       30 s        36 s       0.9 GB
+  C  main     replay        5 units       34 s        43 s       1.3 GB
+  C  main     replay_iso    5 units       41 s        41 s       1.3 GB
+  C  main     si            5 units       37 s        46 s       1.1 GB
+  C  gate     analytic      6 units       10 s        21 s       0.7 GB
+  all finished units together: 11.17 worker-hours (stream A: 8.97, stream B: 1.61, stream C: 0.59)
+
+GPU, card 1 of 4, while workers were running (280 samples): mean utilisation 98 %, at 90 % or more in 98 % of the samples, below 50 % in 2 %; workers at once: up to 6, mean 4.9; memory in use: up to 33.6 GB
+    with 1 workers: mean utilisation 31 % (3 samples)
+    with 2 workers: mean utilisation 84 % (7 samples)
+    with 3 workers: mean utilisation 99 % (22 samples)
+    with 4 workers: mean utilisation 99 % (79 samples)
+    with 5 workers: mean utilisation 100 % (45 samples)
+    with 6 workers: mean utilisation 100 % (124 samples)
+
+GPU, card 2 of 4, while workers were running (271 samples): mean utilisation 99 %, at 90 % or more in 98 % of the samples, below 50 % in 2 %; workers at once: up to 5, mean 4.4; memory in use: up to 23.1 GB
+    with 1 workers: mean utilisation 31 % (4 samples)
+    with 2 workers: mean utilisation 92 % (8 samples)
+    with 3 workers: mean utilisation 99 % (27 samples)
+    with 4 workers: mean utilisation 100 % (77 samples)
+    with 5 workers: mean utilisation 100 % (155 samples)
+
+GPU, card 3 of 4, while workers were running (270 samples): mean utilisation 99 %, at 90 % or more in 98 % of the samples, below 50 % in 1 %; workers at once: up to 5, mean 4.3; memory in use: up to 25.7 GB
+    with 1 workers: mean utilisation 32 % (2 samples)
+    with 2 workers: mean utilisation 88 % (10 samples)
+    with 3 workers: mean utilisation 99 % (26 samples)
+    with 4 workers: mean utilisation 100 % (93 samples)
+    with 5 workers: mean utilisation 100 % (139 samples)
+
+GPU, card 4 of 4, while workers were running (279 samples): mean utilisation 98 %, at 90 % or more in 97 % of the samples, below 50 % in 1 %; workers at once: up to 7, mean 5.5; memory in use: up to 29.4 GB
+    with 1 workers: mean utilisation 32 % (2 samples)
+    with 2 workers: mean utilisation 74 % (11 samples)
+    with 3 workers: mean utilisation 99 % (19 samples)
+    with 4 workers: mean utilisation 100 % (56 samples)
+    with 5 workers: mean utilisation 100 % (24 samples)
+    with 6 workers: mean utilisation 100 % (54 samples)
+    with 7 workers: mean utilisation 100 % (113 samples)
+
+ablation and gate stages with records (14; add --all to see their tables): A balanced, A gate075, A gate095, A leak, A mixed, A redraw, A votes10, A votes3, A votes5, A votes7, B gate075, B gate095, C gate075, C gate095
+
+stream A, main grid, seeds [0, 1, 2, 3, 4]  (per cent; mean over finished seeds)
+  learner                        seeds   BA  worst    F1    BWT   ret-new  ret-site  AUROC  written  lifetime mJ  minutes
+  REWIRE                           5   41.5  29.9  39.0   -9.7     62.0      nan   0.56     100        32.75      0.1
+  REWIRE, vote-weighted            5   41.9  29.2  39.5  -10.3     62.3      nan   0.40     100        32.75      0.1
+  REWIRE-gated                     5   41.5  30.6  39.1   -9.7     62.0      nan   0.56      93        34.17      0.1
+  REWIRE-gated, Mahalanobis        5   41.3  30.3  38.8   -9.9     62.0      nan   0.88      96        45.05      0.1
+  REWIRE-gated, vote-weighted      5   41.8  29.4  39.5  -10.4     62.2      nan   0.40      94        34.35      0.1
+  Ridge readout, same features     5   40.7  25.3  38.3  -10.8     61.5      nan   0.56     100        32.75      0.1
+  SLDA on the inputs               5   33.2  13.2  30.0  -12.9     56.2      nan   0.58     100         0.02      0.0
+  Ridge on the inputs              5   27.5   3.6  23.8  -11.3     54.9      nan   0.58     100         0.02      0.0
+  Random-feature ridge             5   39.8  18.7  37.5  -11.5     60.9      nan   0.56     100        26.67      0.0
+  HD bundling                      5   30.9  14.4  27.0  -17.1     56.8      nan   0.56     100        14.40      0.1
+  EWC                              5   30.9   0.3  22.4  -31.5     53.0      nan   0.40     100        86.76      0.9
+  SI                               5   33.5   2.9  27.4  -22.5     55.2      nan   0.17     100        83.14      1.1
+  LwF                              5   31.7   0.7  24.0  -33.9     54.5      nan   0.09     100        99.78      1.1
+  Rehearsal, 20 per class          5   36.8  15.9  33.4   -3.7     58.2      nan   0.45     100       158.22      0.9
+  Iso-memory rehearsal             5   39.7  18.3  36.9   +0.0     59.8      nan   0.31     100       158.02      0.9
+  DER++                            5   37.8  17.2  34.5   +1.6     58.1      nan   0.25     100       246.15      2.2
+  HLOP                             5   32.3   0.3  24.7  -24.8     54.0      nan   0.28     100        96.85      1.4
+  Fine-tuning                      5   29.6   0.0  19.7  -33.1     52.5      nan   0.36     100        74.83      0.9
+  Joint training                   5   41.9  26.6  38.9   -7.5     61.5      nan   0.37     100        76.77      1.0
+
+stream B, main grid, seeds [0, 1, 2, 3, 4]  (per cent; mean over finished seeds)
+  learner                        seeds   BA  worst    F1    BWT   ret-new  ret-site  AUROC  written  lifetime mJ  minutes
+  REWIRE                           5   40.6  25.1  31.0  -12.8     60.9     62.5   0.57     100        48.53      0.1
+  REWIRE, vote-weighted            5   40.1  23.2  30.9  -11.9     61.3     63.7   0.52     100        48.53      0.1
+  REWIRE-gated                     5   40.4  25.2  30.9  -13.0     61.0     62.5   0.57      98        50.13      0.1
+  REWIRE-gated, Mahalanobis        5   40.5  24.9  30.9  -12.9     61.0     62.7   0.69      99        65.93      0.1
+  REWIRE-gated, vote-weighted      5   39.8  22.0  30.5  -12.2     61.2     63.6   0.52      98        49.59      0.1
+  Ridge readout, same features     5   35.2  13.4  30.3   -7.5     59.9     62.4   0.57     100        48.53      0.1
+  SLDA on the inputs               5   32.9   8.6  21.7  -17.2     55.7     51.7   0.48     100         0.04      0.0
+  Ridge on the inputs              5   20.8   2.4  15.6   -9.6     53.8     49.0   0.48     100         0.04      0.0
+  Random-feature ridge             5   37.0  15.2  30.2   -3.9     59.5     61.4   0.58     100        40.08      0.0
+  HD bundling                      5   29.6  10.7  22.5  -14.5     57.4     58.6   0.57     100        20.98      0.1
+  EWC                              5   29.0   0.0  20.4  -30.2     53.4     55.4   0.52     100       113.17      1.4
+  SI                               5   31.2   0.0  20.5  -25.9     55.0     56.4   0.36     100       109.51      1.7
+  LwF                              5   31.5   0.0  20.8  -32.9     54.9     58.0   0.29     100       128.08      1.7
+  Rehearsal, 20 per class          5   33.8   2.1  29.1   -3.6     57.6     59.5   0.51     100       222.35      1.3
+  Iso-memory rehearsal             5   34.1   7.4  30.7   -1.2     59.4     63.7   0.46     100       218.55      1.4
+  DER++                            5   33.3   4.1  29.2   +2.6     57.5     61.1   0.35     100       318.68      3.3
+  HLOP                             5   29.3   0.1  21.5  -27.1     54.0     55.4   0.34     100       128.68      2.2
+  Fine-tuning                      5   27.4   0.0  19.1  -34.9     52.6     53.9   0.52     100        96.49      1.3
+  Joint training                   5   37.7  20.0  33.0   -5.2     60.6     62.3   0.39     100       110.30      1.4
+
+stream C, main grid, seeds [0, 1, 2, 3, 4]  (per cent; mean over finished seeds)
+  learner                        seeds   BA  worst    F1    BWT   ret-new  ret-site  AUROC  written  lifetime mJ  minutes
+  REWIRE                           5   78.2  54.1  75.8  +19.3     85.9     79.0    nan     100       963.19      0.1
+  REWIRE, vote-weighted            5   78.2  54.1  75.8  +19.3     85.9     79.0    nan     100       963.19      0.1
+  REWIRE-gated                     5   76.6  50.2  74.6  +17.7     84.5     78.7    nan      53      1116.65      0.1
+  REWIRE-gated, Mahalanobis        5   76.6  50.2  74.6  +17.7     84.5     78.7    nan      53      1203.87      0.1
+  REWIRE-gated, vote-weighted      5   76.6  50.2  74.6  +17.7     84.5     78.7    nan      53      1116.65      0.1
+  Ridge readout, same features     5   68.2  16.1  70.4   +9.6     81.7     77.8    nan     100       963.19      0.1
+  SLDA on the inputs               5   80.1  51.0  80.8  +20.6     87.6     79.9    nan     100     25800.45      0.1
+  Ridge on the inputs              5   67.5  42.2  66.1   +6.9     84.3     68.7    nan     100     25800.45      0.1
+  Random-feature ridge             5   61.6   3.9  60.7   +6.5     79.1     76.6    nan     100       574.68      0.1
+  HD bundling                      5   68.2  49.7  58.1   +8.1     80.9     75.0    nan     100       803.65      0.1
+  EWC                              5   69.6  39.3  63.4   +9.5     86.1     78.4    nan     100      4662.63      0.5
+  SI                               5   71.6  42.6  66.1  +11.5     86.2     78.4    nan     100      3977.23      0.6
+  LwF                              5   74.3  38.4  74.4  +14.2     83.2     78.1    nan     100      4989.82      0.5
+  Rehearsal, 20 per class          5   73.0  31.3  74.1  +12.9     86.3     79.2    nan     100      7676.84      0.5
+  Iso-memory rehearsal             5   72.6  30.9  74.3  +12.5     86.4     79.3    nan     100      7676.86      0.6
+  DER++                            5   75.1  40.6  75.3  +15.0     86.6     79.1    nan     100     11585.92      0.8
+  HLOP                             5   73.0  52.7  68.9  +13.0     86.0     77.9    nan     100      3817.95      0.5
+  Fine-tuning                      5   68.7  35.0  62.3   +8.6     86.1     78.2    nan     100      3767.83      0.4
+  Joint training                   5   79.2  55.3  76.7  +19.1     87.1     79.5    nan     100      3766.53      0.5

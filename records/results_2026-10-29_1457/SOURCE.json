@@ -1,0 +1,94 @@
+{
+ "what": "extract of the run records of the benchmark study: final accuracy per learner, benchmark and seed, and the native-protocol summary",
+ "results_folder": "results_2026-10-29_1457",
+ "repository": "https://github.com/Aftab-Hussain302/write-only-continual-learning-a-spiking-memory-that-retains-free",
+ "commit": "0cf600ce326c98fc3262932b632fc813ac2c0a76",
+ "files": {
+  "mnist/shift_none/rows.json": {
+   "made_from": "mnist/shift_none/metrics.csv",
+   "sha256_of_source": "1c8d108c6d928380feca9bd71f6ad32f054a00847c7fb3567bf06bd797dc773d",
+   "rows": 145,
+   "learners": 29,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "nmnist/shift_none/rows.json": {
+   "made_from": "nmnist/shift_none/metrics.csv",
+   "sha256_of_source": "7dd74a37385e274bef6e87cc6ee64992f20481b7ef9f2fd7b53d3c9ebfcf8295",
+   "rows": 145,
+   "learners": 29,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "cifar10/shift_none/rows.json": {
+   "made_from": "cifar10/shift_none/metrics.csv",
+   "sha256_of_source": "2326ada28b03b807910868b2dad8cf9725a7338c39873520e541dfb623eef216",
+   "rows": 145,
+   "learners": 29,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "cifar100/shift_none/rows.json": {
+   "made_from": "cifar100/shift_none/metrics.csv",
+   "sha256_of_source": "b94848410a13b1579e9600f472fc7cd8265145065094eb3c64a61bb6fce6c70a",
+   "rows": 145,
+   "learners": 29,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "shd/shift_none/rows.json": {
+   "made_from": "shd/shift_none/metrics.csv",
+   "sha256_of_source": "a23607f2d8acbec00ac4281125f7e7316f3fd9b64b65c6aa17d1a86a83c9a008",
+   "rows": 145,
+   "learners": 29,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "tinyimagenet/shift_none/rows.json": {
+   "made_from": "tinyimagenet/shift_none/metrics.csv",
+   "sha256_of_source": "8c8a3f12617d6d8aace5f599380302d5f8e0635298df3664d6da180bba99a9fc",
+   "rows": 145,
+   "learners": 29,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "native/native_summary.csv": {
+   "copied_unchanged": true,
+   "sha256_of_source": "379abb7ae827c6c7bc7cbc41ea6fa3ebd5adcc00da71daa0bc0e04277da12583"
+  },
+  "ENVIRONMENT.md": {
+   "copied_unchanged": true,
+   "sha256_of_source": "6e0a275554184646ad366266aa3c705b3cd73a1ab989d939114d213f65d2e577"
+  }
+ }
+}

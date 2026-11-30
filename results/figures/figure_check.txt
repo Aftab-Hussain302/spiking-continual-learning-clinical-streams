@@ -1,0 +1,25 @@
+Lettering of the figures of 2026-11-29_2122 (rewire/clinic/figcheck.py): text against text, against the lines and markers drawn, and against the edge of the figure;
+and what the PostScript writer reported (EPS has no transparency: an artist it had to make opaque would be listed here).
+Text set in Liberation Sans.
+
+edfig1_census: no lettering touches other lettering, a line or the edge
+edfig2_streamc: no lettering touches other lettering, a line or the edge
+edfig3_retention: no lettering touches other lettering, a line or the edge
+edfig4_gate: no lettering touches other lettering, a line or the edge
+edfig5_hardware: no lettering touches other lettering, a line or the edge
+edfig6_encoder: no lettering touches other lettering, a line or the edge
+fig3_transfer: no lettering touches other lettering, a line or the edge
+fig4_stressors: no lettering touches other lettering, a line or the edge
+fig5_returns: no lettering touches other lettering, a line or the edge
+lettering check: 9 figures, 0 places to look at
+
+The EPS files:
+edfig1_census.eps      180.0 x 103.4 mm,   99 kB, text kept as text (TrueType outlines, no bitmap fonts): yes
+edfig2_streamc.eps     180.0 x  80.0 mm,  126 kB, text kept as text (TrueType outlines, no bitmap fonts): yes
+edfig3_retention.eps   180.0 x  74.0 mm,   83 kB, text kept as text (TrueType outlines, no bitmap fonts): yes
+edfig4_gate.eps        180.0 x  68.0 mm,   73 kB, text kept as text (TrueType outlines, no bitmap fonts): yes
+edfig5_hardware.eps    180.0 x 116.0 mm, 2854 kB, text kept as text (TrueType outlines, no bitmap fonts): yes
+edfig6_encoder.eps     180.0 x  66.0 mm,   65 kB, text kept as text (TrueType outlines, no bitmap fonts): yes
+fig3_transfer.eps      180.0 x 216.0 mm,  278 kB, text kept as text (TrueType outlines, no bitmap fonts): yes
+fig4_stressors.eps     180.0 x 215.0 mm,  198 kB, text kept as text (TrueType outlines, no bitmap fonts): yes
+fig5_returns.eps       180.0 x 215.0 mm,  242 kB, text kept as text (TrueType outlines, no bitmap fonts): yes

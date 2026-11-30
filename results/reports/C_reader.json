@@ -1,0 +1,246 @@
+{
+ "tables": {
+  "A 2015": {
+   "rows": 3198,
+   "case_id": "code (one case per spectrum)",
+   "date_format": "no acquisition_date column",
+   "descriptive_columns": [
+    "code",
+    "species",
+    "laboratory_species"
+   ],
+   "dates_filled": 0,
+   "dates_written_like": "",
+   "dates_read_in_table": 0,
+   "duplicate_rows": 0,
+   "absent_columns": [],
+   "per_pair": {
+    "Escherichia coli | Ceftriaxone": {
+     "susceptible": 70,
+     "resistant_or_intermediate": 27
+    },
+    "Klebsiella pneumoniae | Ceftriaxone": {
+     "susceptible": 36,
+     "resistant_or_intermediate": 11
+    },
+    "Staphylococcus aureus | Oxacillin": {
+     "susceptible": 58,
+     "resistant_or_intermediate": 16
+    }
+   },
+   "conflicting_labels": 0,
+   "other_label_values": {},
+   "panel_spectra": 218,
+   "dated": 0
+  },
+  "A 2016": {
+   "rows": 34868,
+   "case_id": "code (one case per spectrum)",
+   "date_format": "no acquisition_date column",
+   "descriptive_columns": [
+    "code",
+    "species",
+    "laboratory_species"
+   ],
+   "dates_filled": 0,
+   "dates_written_like": "",
+   "dates_read_in_table": 0,
+   "duplicate_rows": 0,
+   "absent_columns": [],
+   "per_pair": {
+    "Escherichia coli | Ceftriaxone": {
+     "susceptible": 1046,
+     "resistant_or_intermediate": 338
+    },
+    "Klebsiella pneumoniae | Ceftriaxone": {
+     "susceptible": 616,
+     "resistant_or_intermediate": 149
+    },
+    "Staphylococcus aureus | Oxacillin": {
+     "susceptible": 804,
+     "resistant_or_intermediate": 263
+    }
+   },
+   "conflicting_labels": 0,
+   "other_label_values": {
+    "I(1), S(1)": 8,
+    "R(1), S(1)": 2
+   },
+   "panel_spectra": 3216,
+   "dated": 0
+  },
+  "A 2017": {
+   "rows": 43122,
+   "case_id": "code (one case per spectrum)",
+   "date_format": "no acquisition_date column",
+   "descriptive_columns": [
+    "code",
+    "species",
+    "laboratory_species"
+   ],
+   "dates_filled": 0,
+   "dates_written_like": "",
+   "dates_read_in_table": 0,
+   "duplicate_rows": 0,
+   "absent_columns": [],
+   "per_pair": {
+    "Escherichia coli | Ceftriaxone": {
+     "susceptible": 1629,
+     "resistant_or_intermediate": 465
+    },
+    "Klebsiella pneumoniae | Ceftriaxone": {
+     "susceptible": 1092,
+     "resistant_or_intermediate": 181
+    },
+    "Staphylococcus aureus | Oxacillin": {
+     "susceptible": 1174,
+     "resistant_or_intermediate": 271
+    }
+   },
+   "conflicting_labels": 0,
+   "other_label_values": {
+    "R(1), S(1)": 11,
+    "I(1), S(1)": 1
+   },
+   "panel_spectra": 4812,
+   "dated": 0
+  },
+  "A 2018": {
+   "rows": 30069,
+   "case_id": "code (one case per spectrum)",
+   "date_format": "no acquisition_date column",
+   "descriptive_columns": [
+    "code",
+    "species",
+    "laboratory_species"
+   ],
+   "dates_filled": 0,
+   "dates_written_like": "",
+   "dates_read_in_table": 0,
+   "duplicate_rows": 0,
+   "absent_columns": [],
+   "per_pair": {
+    "Escherichia coli | Ceftriaxone": {
+     "susceptible": 1130,
+     "resistant_or_intermediate": 256
+    },
+    "Klebsiella pneumoniae | Ceftriaxone": {
+     "susceptible": 667,
+     "resistant_or_intermediate": 108
+    },
+    "Staphylococcus aureus | Oxacillin": {
+     "susceptible": 1028,
+     "resistant_or_intermediate": 176
+    }
+   },
+   "conflicting_labels": 0,
+   "other_label_values": {
+    "R(1), S(1)": 10
+   },
+   "panel_spectra": 3365,
+   "dated": 0
+  },
+  "B 2018": {
+   "rows": 5897,
+   "case_id": "code (one case per spectrum)",
+   "date_format": "no acquisition_date column",
+   "descriptive_columns": [
+    "species",
+    "code",
+    "combined_code"
+   ],
+   "dates_filled": 0,
+   "dates_written_like": "",
+   "dates_read_in_table": 0,
+   "duplicate_rows": 0,
+   "absent_columns": [],
+   "per_pair": {
+    "Escherichia coli | Ceftriaxone": {
+     "susceptible": 168,
+     "resistant_or_intermediate": 45
+    },
+    "Klebsiella pneumoniae | Ceftriaxone": {
+     "susceptible": 134,
+     "resistant_or_intermediate": 18
+    },
+    "Staphylococcus aureus | Oxacillin": {
+     "susceptible": 325,
+     "resistant_or_intermediate": 21
+    }
+   },
+   "conflicting_labels": 0,
+   "other_label_values": {},
+   "panel_spectra": 711,
+   "dated": 0
+  },
+  "C 2018": {
+   "rows": 4696,
+   "case_id": "code (one case per spectrum)",
+   "date_format": "no acquisition_date column",
+   "descriptive_columns": [
+    "species",
+    "code"
+   ],
+   "dates_filled": 0,
+   "dates_written_like": "",
+   "dates_read_in_table": 0,
+   "duplicate_rows": 0,
+   "absent_columns": [],
+   "per_pair": {
+    "Escherichia coli | Ceftriaxone": {
+     "susceptible": 765,
+     "resistant_or_intermediate": 151
+    },
+    "Klebsiella pneumoniae | Ceftriaxone": {
+     "susceptible": 311,
+     "resistant_or_intermediate": 55
+    },
+    "Staphylococcus aureus | Oxacillin": {
+     "susceptible": 697,
+     "resistant_or_intermediate": 41
+    }
+   },
+   "conflicting_labels": 0,
+   "other_label_values": {},
+   "panel_spectra": 2020,
+   "dated": 0
+  },
+  "D 2018": {
+   "rows": 10436,
+   "case_id": "code (one case per spectrum)",
+   "date_format": "no acquisition_date column",
+   "descriptive_columns": [
+    "code",
+    "species",
+    "genus"
+   ],
+   "dates_filled": 0,
+   "dates_written_like": "",
+   "dates_read_in_table": 0,
+   "duplicate_rows": 0,
+   "absent_columns": [],
+   "per_pair": {
+    "Escherichia coli | Ceftriaxone": {
+     "susceptible": 1796,
+     "resistant_or_intermediate": 198
+    },
+    "Klebsiella pneumoniae | Ceftriaxone": {
+     "susceptible": 2028,
+     "resistant_or_intermediate": 123
+    },
+    "Staphylococcus aureus | Oxacillin": {
+     "susceptible": 0,
+     "resistant_or_intermediate": 0
+    }
+   },
+   "conflicting_labels": 0,
+   "other_label_values": {},
+   "panel_spectra": 4145,
+   "dated": 0
+  }
+ },
+ "spectra_listed": 18487,
+ "spectra_read": 18487,
+ "spectra_unreadable": 0,
+ "unreadable_examples": []
+}

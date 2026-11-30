@@ -1,0 +1,26 @@
+data check of 2026-11-29 00:29, streams A, B, C
+  [ok]       HMS train.csv has 106800 rows (the release has 106,800)
+  [ok]       HMS has 17089 labelled recordings (the release has 17,089)
+  [ok]       recordings without a file: 0; unreadable: 0
+  [ok]       patients with at least one window: 1949 (the release has 1,950 patients)
+  [ok]       windows read: 49143; without a majority label: 2431
+  [ok]       windows left out: 320 with missing samples, 0 past the end of the recording, of 49463
+  [ok]       classes with windows: seizure 11465 (991 patients), lpd 7411 (247 patients), gpd 6255 (225 patients), lrda 4455 (316 patients), grda 7436 (718 patients), other 12121 (1112 patients)
+  [ok]       encoder delta, theta 2.0, T 100 (encoder grid): 24 % of the event bins are filled, reconstruction error nan
+  [ok]       TUEV has 518 recordings (the release has 518: 359 for training, 159 for evaluation); here: eval 159, train 359
+  [ok]       TUEV recordings that could not be read: 0; without a .rec file: 0; without a readable annotation: 0
+  [ok]       windows of hospital 2 per class (rule 'centre'): spsw 38, lpd 239, gpd 252, other 800; patients of hospital 2: 364
+  [ok]       hospital 1 inside stream B: 49143 windows (stream A has 49143)
+  [ok]       encoder of stream B: delta, theta 2.0, T 100, amplitude scale 11.0153 (stream A: delta, 2.0, 100, 11.0153)
+  [ok]       amplitude of hospital 2: median spread of a recording 7.1 microvolts, 0.64 times the scale of hospital 1 that sets the encoder threshold
+  [ok]       event bins filled in stream B: 24 %
+  [CHECK]    patients drawn a second time by a return or an admission, per seed: 0: 112, 1: 95, 2: 111, 3: 108, 4: 114 (stream A, hospital 1 alone: 0: 0, 1: 0, 2: 0, 3: 10, 4: 7); of these at hospital 2, by class: seed 0: SPSW 42, LPD 39, GPD 31; seed 1: SPSW 24, GPD 46, LPD 23; seed 2: SPSW 23, GPD 51, LPD 37; seed 3: SPSW 44, GPD 25, LPD 39; seed 4: SPSW 22, GPD 51, LPD 41; chunks from hospital 2 per seed: 0: 14, 1: 14, 2: 14, 3: 14, 4: 14
+  [CHECK]    chunks of hospital 2 that had to repeat windows (a class with fewer than 80 usable windows, at most 8 per patient): seed 0: SPSW 3; seed 1: SPSW 2; seed 2: SPSW 2; seed 3: SPSW 3; seed 4: SPSW 2  -> decide before training: say so in the Methods, or take the labelling rule 'window' (more pattern windows), or shorten the chunks of hospital 2
+  [ok]       panel spectra listed 18487, read 18487, missing or unreadable 0
+  [ok]       laboratory B: 711 panel spectra (the describe report of 23 November counted 711)
+  [ok]       laboratory C: 2020 panel spectra (the describe report of 23 November counted 2020)
+  [ok]       laboratory D: 4145 panel spectra (the describe report of 23 November counted 4145)
+  [ok]       laboratory A: 11611 panel spectra from 11611 cases, 0 with an acquisition date, 48 months
+  [CHECK]    laboratory A, spectra with a date: 0 of 11611  -> the others were placed inside their year by a fixed draw; the Methods must say so
+  [ok]       development data of stream C: 755 spectra (the calibration asks for 512)
+  [CHECK]    laboratory C against the published archive: not checked
